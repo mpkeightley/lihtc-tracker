@@ -46,7 +46,9 @@ The property map uses HUD records and Census boundaries. The authority charts us
 
 If you use the LIHTC Tracker in research, analysis, or other publications, citation is appreciated.
 
-> Keightley, Mark P. (2026). *LIHTC Tracker* (Version 1.0.0) [Computer software]. [Live tracker](https://lihtc-tracker.mpk-insights.workers.dev/)
+> Keightley, Mark P. (2026). *[LIHTC Tracker](https://lihtc-tracker.mpk-insights.workers.dev/)* (Version XX.YY.ZZ).
+
+Replace `XX.YY.ZZ` with the version listed at the bottom of Data Notes in the tracker you used.
 
 No permission is granted for commercial reuse of the original source code. Please contact the author regarding commercial applications.
 
