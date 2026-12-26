@@ -1,6 +1,6 @@
 # Release history
 
-## v1.0.0 — Initial public release (candidate)
+## v1.0.0 — December 26, 2026
 
 - Explore 55,345 HUD property records on a map. Search by state, county or congressional district and filter by credit type and service year.
 - Download selected records and fields. See how missing unit counts affect totals.

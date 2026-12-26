@@ -56,7 +56,7 @@
     return p;
   }
 
-  // Use linked paragraphs for the author statement, data source and contact details.
+  // Use linked paragraphs for the author statement and data source.
   function disclaimerSection() {
     var frag = document.createDocumentFragment();
     var h2 = document.createElement("h2");
@@ -84,16 +84,6 @@
           text: "HUD LIHTC Property Database",
           href: "https://www.huduser.gov/portal/datasets/lihtc/property.html",
         },
-        ".",
-      ])
-    );
-
-    frag.appendChild(
-      paragraphWithLinks([
-        "Contact: ",
-        { text: "mark.p.keightley@gmail.com", href: "mailto:mark.p.keightley@gmail.com" },
-        " or ",
-        { text: "LinkedIn", href: "https://www.linkedin.com/in/mark-keightley-711a52a/" },
         ".",
       ])
     );

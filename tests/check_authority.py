@@ -251,7 +251,9 @@ def run(page):
     assert rows == sorted(source, key=lambda r: r["calendar_year"], reverse=True)
     # Leaving the table and returning through navigation restores the chart
     # while preserving both jurisdictions and the selected years.
-    q("#tracker-links a").last.click()
+    expect(q("#tracker-github")).to_have_attribute("target", "_blank")
+    expect(q("#tracker-github svg")).to_be_visible()
+    q('#tracker-links a[href="data-notes.html"]').click()
     q("#tracker-links a").nth(1).click()
     expect(q(".tabulate")).to_have_text("View table")
     expect(q(".drawing rect[data-year]")).to_have_count(18)
@@ -299,7 +301,11 @@ def run(page):
     help_button.tap()
     expect(help_note).to_be_hidden()
     q("#tracker-nav button").click()
-    q("#tracker-links a").last.click()
+    expect(q("#tracker-github span")).to_be_visible()
+    q('#tracker-links a[href="data-notes.html"]').click()
+    repo = "https://github.com/mpkeightley/lihtc-tracker"
+    expect(q("#software-version a[href*='github.com']")).to_have_attribute("href", repo)
+    expect(q("#tracker-github")).to_have_attribute("href", repo)
     expect(q("#authority-notes")).to_contain_text("$2 million")
     expect(q("#authority-notes")).to_contain_text("Estimated credit authority for 1987–90")
     expect(q("#authority-sources")).to_contain_text("Annual checks")
