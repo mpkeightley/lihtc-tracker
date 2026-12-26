@@ -1,13 +1,42 @@
 name: Technical problem
 description: Report a feature that does not work as expected.
+labels: ["bug"]
 body:
   - type: markdown
     attributes:
-      value: Please leave out private contact information and personal details about residents.
+      value: Leave out private contact information and personal details about residents. Only share material suitable for public viewing.
   - type: textarea
-    id: details
+    id: steps
     attributes:
-      label: Steps to reproduce
-      description: Include the page, device, browser, filters and what happened.
+      label: "Steps to reproduce"
+      description: "Which page, buttons, filters and selections did you use?"
     validations:
       required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "What happened?"
+      description: "Describe what you saw and how it affected your work."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What did you expect?"
+      description: "Describe the result you expected."
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: "Tracker and device details"
+      description: "If known, include the version from Data Notes, your browser and device."
+    validations:
+      required: false
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Supporting evidence"
+      description: "Include an error message or a screenshot with private information removed."
+    validations:
+      required: false

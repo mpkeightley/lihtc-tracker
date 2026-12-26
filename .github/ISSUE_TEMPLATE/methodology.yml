@@ -1,13 +1,28 @@
 name: Methodology question
 description: Ask about a source, definition or calculation.
+labels: ["methodology"]
 body:
   - type: markdown
     attributes:
-      value: Please leave out private contact information and personal details about residents.
+      value: Leave out private contact information and personal details about residents. Only share material suitable for public viewing.
   - type: textarea
-    id: details
+    id: topic
     attributes:
-      label: Question
-      description: Identify the page, calculation or source and what needs clarification.
+      label: "Which measure or method?"
+      description: "Include the page, chart or table and the relevant year or geography."
     validations:
       required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: "What would you like clarified?"
+      description: "Describe the part of the calculation, source or definition that is unclear."
+    validations:
+      required: true
+  - type: textarea
+    id: example
+    attributes:
+      label: "Example or source"
+      description: "If useful, include a public reference or example of how you interpreted the figure."
+    validations:
+      required: false

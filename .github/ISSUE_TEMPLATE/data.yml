@@ -1,13 +1,35 @@
 name: Data discrepancy
 description: Flag a record or total for review.
+labels: ["data discrepancy"]
 body:
   - type: markdown
     attributes:
-      value: Please leave out private contact information and personal details about residents.
+      value: Leave out private contact information and personal details about residents. Only share material suitable for public viewing.
   - type: textarea
-    id: details
+    id: record
     attributes:
-      label: Record or figure
-      description: Include the property ID or jurisdiction, year, figure and a public source if available.
+      label: "Which record or figure?"
+      description: "Include the page, property ID or jurisdiction, year and relevant filters."
     validations:
       required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "What does the tracker show?"
+      description: "Include the exact value, unit and tracker version if known."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "What did you expect?"
+      description: "Give the comparison value or explain why the figure appears incorrect."
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Source or example"
+      description: "If available, give a public source, table, page or calculation that supports the comparison."
+    validations:
+      required: false
