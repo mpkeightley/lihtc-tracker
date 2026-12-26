@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 121" width="920" height="121" role="img" aria-labelledby="heading">
+<title id="heading">LIHTC Tracker — Low-Income Housing Tax Credit · United States</title>
+<rect width="920" height="121" rx="6" fill="#0f3451"/>
+<path d="M6 0V121H0V0Z" fill="#be6744"/>
+<g transform="translate(37,31) scale(2.2)">
+<path fill="white" d="M1 11 13 2l12 9v3L13 6 1 14zm1 5 4-3v12H2zm8-5 4-3v17h-4zm8 1 5 3v10h-5z"/>
+<circle cx="22" cy="4" r="3" fill="#d57d55"/>
+</g>
+<text x="115" y="61" font-family="Georgia,serif" font-weight="bold" font-size="38" fill="white">LIHTC Tracker</text>
+<text x="116" y="89" font-family="Arial,sans-serif" font-size="16" fill="#dceaf5">Low-Income Housing Tax Credit · United States</text>
+</svg>

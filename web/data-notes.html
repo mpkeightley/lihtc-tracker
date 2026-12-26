@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Disclaimers and Data Notes - LIHTC Tracker</title>
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+  <header id="app-header">
+    <div id="app-title">LIHTC Tracker</div>
+    <nav id="tracker-nav" data-page="notes" aria-label="Tracker pages"></nav>
+  </header>
+  <script defer src="src/navigation.js"></script>
+  <div id="data-notes-page">
+    <header id="data-notes-header">
+      <h1>Disclaimers and Data Notes</h1>
+      <a id="data-notes-back-link" href="index.html">&larr; Back to map</a>
+    </header>
+
+
+    <main id="data-notes-content">
+      <div id="disclaimer"></div>
+      <section id="unit-counts" aria-labelledby="unit-heading">
+        <h2 id="unit-heading">How units are counted</h2>
+        <p>
+          Housing agencies report how many apartments a property has and how many
+          are set aside for low-income households. HUD publishes those numbers
+          alongside a second set that fills in some gaps and resolves some conflicts.
+          The tracker reads all four counts directly from HUD.
+        </p>
+        <table>
+          <caption>Nationwide totals across project records. Bold numbers are the tracker defaults.</caption>
+          <thead>
+            <tr><th scope="col">Units</th><th scope="col">Reported</th><th scope="col">HUD-adjusted</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Total</th>
+              <td><span data-count="units">&mdash;</span><code>units</code></td>
+              <td><strong data-count="adjustedUnits">&mdash;</strong><code>adjustedUnits</code></td>
+            </tr>
+            <tr>
+              <th scope="row">Low-income</th>
+              <td><strong data-count="liUnits">&mdash;</strong><code>liUnits</code></td>
+              <td><span data-count="adjustedLiUnits">&mdash;</span><code>adjustedLiUnits</code></td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          <strong>Total units.</strong> The tracker uses HUD&rsquo;s adjusted count so the total
+          matches <a href="https://www.huduser.gov/portal/Datasets/lihtc/LIHTC-2024-Tables.pdf">HUD&rsquo;s published figures</a>.
+          In the April 2026 release, HUD added 13,501 units across 634 records.
+          That difference reflects how HUD counted the units. It does not mean
+          13,501 apartments were built.
+        </p>
+        <p>
+          For example, Colony Lakes in Florida (FLA20110001) reported 220 apartments
+          in total and 330 low-income apartments. Both numbers cannot be right.
+          HUD raised the total to 330. The counts by bedroom size add up to 220,
+          so the actual number of apartments remains uncertain.
+        </p>
+        <p>
+          <strong>Low-income units.</strong> The tracker uses the reported count because HUD
+          sometimes counts every apartment as low-income when the original count
+          is blank or zero. Brookside Estates in Connecticut (CTA00000013)
+          reported 100 apartments and left the low-income count blank. HUD&rsquo;s
+          adjusted figure is 100. The tracker lists the low-income count as unavailable.
+        </p>
+        <p>
+          <strong>Reading the numbers.</strong> Each property counts toward the property
+          total, even if a unit count is blank. For example, if 2 of 10 properties lack
+          a low-income unit count, the map shows 10 properties and adds up low-income
+          units for the other 8. The number of low-income apartments at those 2 properties
+          is unknown. A reported zero means the property reported no low-income units.
+        </p>
+        <p>
+          <strong>The two figures can overlap.</strong> If both unit counts are unknown
+          for a property, it appears in both figures. Adding them would count that
+          property twice.
+        </p>
+        <p>
+          A project can appear again after refinancing, so the totals do not show
+          how many distinct homes remain affordable today.
+        </p>
+        <p>
+          <strong>Do not divide the two default totals to estimate the low-income share.</strong>
+          They can cover different properties. For a share based on reported counts,
+          use the same records for both sums. Keep records with two positive reported
+          counts where low-income units do not exceed total units. Say how many records
+          you excluded.
+        </p>
+        <p>
+          <strong>CSV download.</strong> Each unit option includes both columns
+          shown above. The original columns <code>units</code> and <code>liUnits</code>
+          contain HUD&rsquo;s N_UNITS and LI_UNITS. The new columns <code>adjustedUnits</code>
+          and <code>adjustedLiUnits</code> contain N_UNITSR and LI_UNITR.
+          See page 3 of the data dictionary in
+          <a href="https://www.huduser.gov/lihtc/lihtcpub.zip">HUD&rsquo;s property database (ZIP)</a>.
+        </p>
+        <p>
+          <strong>Which properties are in the CSV?</strong> By default, the download
+          includes every property in the displayed count, even those outside the
+          map view. Select <strong>Limit CSV to current map view</strong> to include
+          only properties whose map coordinates fall inside the visible area.
+          Both options respect your place, year and credit filters. The map option
+          uses the displayed pin, including state centers. It skips records without pins.
+          The download button shows how many properties the file will contain.
+        </p>
+      </section>
+      <section id="location-review">
+        <h2>Why some locations differ from HUD</h2>
+        <p>A review identified 13 properties where the mapped state differed from
+          the project state in HUD&rsquo;s records.
+          Three properties on Southern Avenue are in Washington, DC. A simplified
+          border put them in Maryland. The tracker retains HUD&rsquo;s coordinates
+          and uses the detailed Census boundary to count them in DC.</p>
+        <p>Documented development addresses resolved eight other discrepancies. For example,
+          Momentum at Shady Grove listed a developer&rsquo;s office in Virginia.
+          The map shows the apartments in Maryland. Four Imperial Pointe phases
+          share a Kentucky pin. The pin and its census tract describe the site.
+          They may not identify each building.</p>
+        <p>Two records have no pin. Sicangu Village Estates IV counts in Todd County,
+          South Dakota, and its statewide district. HUD&rsquo;s &ldquo;TEST PROPERTY&rdquo;
+          lists Alaska but points to Washington state. Its 12 units remain in
+          national totals only, pending confirmation. That is why state counts add up to
+          one fewer property than the national count.</p>
+        <p>Choose <strong>Location review and original HUD details</strong> in the CSV
+          options for the reason, source, date and original location fields.
+          Blank review fields mean the record was outside this review.
+          The review used <a href="https://www2.census.gov/geo/tiger/TIGER2025/">2025 Census boundaries</a>,
+          housing agency records and local address data. These are tracker decisions.
+          HUD has not revised the underlying file as part of this review.</p>
+      </section>
+      <div id="release-notes"><p id="data-notes-loading">Loading data notes&hellip;</p></div>
+      <section id="authority-notes">
+        <h2>State Credit Authority</h2>
+        <p><strong>Authority data updated <time datetime="2026-12-25">2026-12-25</time>.</strong>
+          The series covers calendar years 1987–2026.</p>
+        <p>For each calendar year, the population formula multiplies the prescribed population
+          by the federal rate per person.
+          Through <a href="https://www.irs.gov/pub/irs-prior/f8610--2000.pdf">2000</a>,
+          the rate was $1.25 per person and no minimum applied.
+          In <a href="https://www.irs.gov/pub/irs-prior/f8610--2001.pdf">2001</a>,
+          the rate rose to $1.50 and a $2 million minimum took effect.
+          The rate rose to $1.75 in 2002. Rates and minimums can change each year.
+          Starting in 2001, each jurisdiction receives the larger of its population
+          multiplied by that year&rsquo;s rate or that year&rsquo;s minimum.
+          Totals are calculated from unrounded amounts and then rounded
+          to the nearest dollar. All amounts are in nominal dollars.</p>
+        <p>The default national total includes all 50 states, DC and the five territories.
+          Comparable formula data for all 56 jurisdictions begin in 1994. Select
+          <strong>50 states + DC</strong> for a longer series. The tracker uses IRS
+          population tables beginning in 1991.</p>
+        <p>For the national series, the copper line through 1993 shows the 50 states
+          and DC only. The dashed portion shows credit authority estimated from
+          Census Bureau population figures for 1987–90.
+          The blue line begins in 1994 and includes the territories. The gap marks the
+          change in coverage. The table and selected CSV keep the earlier figures in
+          separate columns. National Pool receipts retain their own coverage.</p>
+        <p><strong>Estimated credit authority for 1987–90.</strong> IRS population tables
+          could not be located for these years. For each state and DC, the tracker
+          estimates annual credit authority by multiplying
+          <a href="https://www.law.cornell.edu/cfr/text/26/1.42-1T#b">$1.25 per resident</a>
+          by the Census Bureau's resident population estimate available before the credit year.
+          The Census Bureau rounded those population estimates to the nearest thousand.
+          The credit authority estimates exclude territories.</p>
+        <p>For example, the 1987 calculation uses population estimates for July 1986.
+          Sources disagree on the 1988 figures for Hawaii and Massachusetts. The 1989
+          calculation uses a later reprint of provisional estimates because the original
+          release could not be verified. The 1990 estimate and the 1991 IRS table both
+          use July 1989 populations. This explains the unchanged amounts in 1991.</p>
+        <p>Choose a range that includes 1987–90 to see the estimates. Trend Explorer
+          uses a dashed line and State Comparison uses lighter bars. An asterisk marks
+          estimated years in the table.</p>
+        <p><strong>Year ranges.</strong> Each tab remembers its own range. Trend Explorer
+          opens with the national series beginning in 1994. State Comparison shows the latest ten years.
+          From and To set the years in the chart, table and selected CSV download.
+          Both endpoints are included. The 5Y, 10Y and 20Y shortcuts end in the latest
+          available year. All years starts in 1987. Selecting a year on either chart
+          updates the summary year without changing the range.</p>
+        <p>The National Pool redistributes unused authority. The first distribution was in 1992.
+          A zero means that the IRS listed no receipt or that there was no pool that year, as in
+          <a href="https://www.irs.gov/irb/2010-46_IRB">2010</a>. Adding receipts to formula
+          amounts across years can count the same authority twice.</p>
+        <p>These measures exclude project awards and bond-financed credits. The full credit
+          ceiling also accounts for other items such as returns and unused prior authority.
+          Property service years on the map come from a separate HUD dataset.</p>
+      </section>
+      <section id="authority-sources">
+        <h2>Sources and annual checks</h2>
+        <p>In the <a href="state-credit-authority.html?table=1">authority table</a>,
+          select a year to see the population, formula and National Pool sources for
+          that year. The full download lists the source links and evidence status for
+          each state, DC and territory.</p>
+        <p><a href="data/authority.csv" download>All jurisdictions and source records (CSV)</a></p>
+        <p>The annual checks give the rate, minimum, number of jurisdictions with
+          population data, formula totals and National Pool distributions for each year.
+          The 56-jurisdiction total is blank until 1994 because the five territories
+          lack comparable population data for earlier years. Blank National Pool entries
+          before 1992 indicate that distributions had not begun.</p>
+        <p><a href="data/annual-checks.csv" download>Annual checks, 1987–2026 (CSV)</a></p>
+      </section>
+      <section id="software-version">
+        <h2>Tracker software</h2>
+        <p>Version 1.0.0 · Release candidate</p>
+      </section>
+    </main>
+  </div>
+
+  <script src="src/utils.js"></script>
+  <script src="src/data-notes.js"></script>
+</body>
+</html>

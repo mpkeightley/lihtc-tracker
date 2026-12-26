@@ -1,0 +1,13 @@
+name: Methodology question
+description: Ask about a source, definition or calculation.
+body:
+  - type: markdown
+    attributes:
+      value: Please leave out private contact information and personal details about residents.
+  - type: textarea
+    id: details
+    attributes:
+      label: Question
+      description: Identify the page, calculation or source and what needs clarification.
+    validations:
+      required: true

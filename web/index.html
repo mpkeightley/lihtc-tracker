@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<!-- Static site. Leaflet and chroma.js, including their licenses, are
+     served from web/vendor. Keep the versioned paths in sync when updating. -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LIHTC Tracker</title>
+
+  <!-- Leaflet's stylesheet must load before styles.css below, since
+       styles.css intentionally overrides a couple of Leaflet's defaults
+       (e.g. the shade-by control's popup/box chrome). -->
+  <link rel="stylesheet" id="leaflet-css" href="vendor/leaflet-1.9.4/leaflet.css" />
+  <link rel="stylesheet" href="src/styles.css" />
+</head>
+<body>
+
+  <div id="app">
+    <header id="app-header">
+      <div id="header-title-row">
+        <h1 id="app-title">
+          <svg viewBox="0 0 26 27" width="26" height="27" aria-hidden="true">
+            <path fill="var(--marine)" d="M1 11 13 2l12 9v3L13 6 1 14zm1 5 4-3v12H2zm8-5 4-3v17h-4zm8 1 5 3v10h-5z"/>
+            <circle fill="var(--copper)" cx="22" cy="4" r="3"/>
+          </svg>
+          LIHTC Tracker
+        </h1>
+
+        <p id="national-total" aria-live="polite">Loading property data&hellip;</p>
+      </div>
+      <nav id="tracker-nav" data-page="map" aria-label="Tracker pages"></nav>
+    </header>
+    <script src="src/navigation.js"></script>
+
+
+    <div id="filter-bar">
+      <div id="filter-bar-compact">
+        <button
+          id="filters-toggle-btn"
+          type="button"
+          class="btn"
+          aria-expanded="false"
+          aria-controls="filter-controls"
+          disabled
+        >
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16">
+            <path d="M3 7h4m4 0h10M3 17h10m4 0h4M7 5h4v4H7zM13 15h4v4h-4z"/>
+          </svg>
+          Search &amp; filter <span class="toggle-caret" aria-hidden="true">&#9662;</span>
+        </button>
+
+
+        <div id="selection-summary" aria-live="polite">
+          <div class="selection-heading">
+            <span id="selection-summary-place">Nationwide</span>
+            <span id="selection-property-count">Loading&hellip;</span>
+            <a id="unit-method" href="data-notes.html#unit-counts" target="_blank" rel="noopener">How units are counted</a>
+          </div>
+          <div id="selection-summary-counts"></div>
+          <span id="selection-summary-filters"></span>
+          <div id="csv-export-message" hidden>Select at least one variable to download.</div>
+        </div>
+
+
+        <button
+          id="results-list-toggle-btn"
+          type="button"
+          class="btn"
+          aria-expanded="false"
+          aria-controls="results-list-panel"
+          title="Browse and search the individual properties in the current selection"
+          disabled
+        >
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16">
+            <path d="M8 5h13M8 12h13M8 19h13M3 5h.5M3 12h.5M3 19h.5"/>
+          </svg>
+          Browse properties
+        </button>
+
+
+        <div id="csv-columns-group">
+          <button
+            id="csv-columns-toggle-btn"
+            type="button"
+            class="btn"
+            aria-expanded="false"
+            aria-controls="csv-columns-panel"
+            title="Choose which variables to include in the CSV download"
+            disabled
+          >
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16">
+              <path d="M3 4h18v16H3zM9 4v16M15 4v16"/>
+            </svg>
+            Variables <span class="toggle-caret" aria-hidden="true">&#9662;</span>
+          </button>
+          <div id="csv-columns-panel" role="group" aria-label="CSV columns to include" hidden></div>
+        </div>
+
+        <!-- With variables selected, zero properties still yields a header-only CSV. -->
+        <div id="csv-download">
+          <button id="csv-export-btn" type="button" class="btn" disabled>
+            Download CSV
+          </button>
+          <label>
+            <input id="csv-map-only" type="checkbox" autocomplete="off" disabled />
+            Limit CSV to current map view
+          </label>
+        </div>
+      </div>
+
+      <div id="filter-controls" hidden>
+        <div id="place-search-group">
+          <label for="place-search-input">Search state, county, or district</label>
+          <input
+            id="place-search-input"
+            role="combobox"
+            aria-autocomplete="list"
+            aria-controls="place-suggestions"
+            aria-expanded="false"
+            type="text"
+            autocomplete="off"
+            spellcheck="false"
+            placeholder="e.g. California, Jefferson County, TX-18"
+            disabled
+          />
+          <!-- Clears the current place selection back to nationwide; only
+               shown once the search box has text in it (see filters.js's
+               updateClearButtonVisibility()). -->
+          <button id="place-clear-btn" type="button" aria-label="Clear place selection" hidden disabled>
+            &times;
+          </button>
+
+          <ul id="place-suggestions" aria-label="Matching places" role="listbox" hidden></ul>
+        </div>
+
+        <div id="year-range-group">
+          <label id="year-range-label">Placed in service</label>
+          <input id="year-min-input" type="number" aria-labelledby="year-range-label" aria-label="From year" disabled />
+          <span class="year-range-sep" aria-hidden="true">&ndash;</span>
+          <input id="year-max-input" type="number" aria-labelledby="year-range-label" aria-label="To year" disabled />
+        </div>
+
+        <fieldset id="credit-filter-group" disabled>
+          <legend>Credit type</legend>
+          <label><input type="checkbox" class="credit-checkbox" value="9%" /> 9%</label>
+          <label><input type="checkbox" class="credit-checkbox" value="4%" /> 4%</label>
+          <label><input type="checkbox" class="credit-checkbox" value="Both" /> Both</label>
+          <label><input type="checkbox" class="credit-checkbox" value="TCEP" /> TCEP</label>
+        </fieldset>
+
+        <div class="filter-actions">
+          <button id="filters-reset-btn" type="button" class="btn" disabled>Reset filters</button>
+          <button id="filters-close-btn" type="button" class="btn"
+                  aria-label="Close filters and keep selections" aria-keyshortcuts="Escape"
+                  title="Close filters and keep selections (Esc)">&times;</button>
+        </div>
+      </div>
+    </div>
+
+
+    <div id="fallback-notice" role="alert" hidden>
+      <span id="fallback-notice-text"></span>
+      <button id="fallback-notice-dismiss-btn" type="button" aria-label="Dismiss notice">&times;</button>
+    </div>
+
+    <div id="map-tip">
+      <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+           stroke-width="2" stroke-linecap="round" aria-hidden="true">
+        <circle cx="10" cy="10" r="7" />
+        <path d="m15 15 6 6M7 10h6m-3-3v6" />
+      </svg>
+      <span><strong>Explore the map</strong> Zoom in or use
+        <button id="map-tip-search" type="button" aria-controls="filter-controls" disabled>Search &amp; filter</button>
+        to find a county or congressional district. Zoom closer to see individual properties.</span>
+    </div>
+
+    <main id="main-content">
+      <div id="map-container">
+        <!-- map.js mounts the Leaflet map onto this div. Left empty here;
+             Leaflet builds its own DOM inside it at runtime. -->
+        <div id="map"></div>
+
+
+        <div id="loading-overlay" class="overlay">
+          <div class="spinner" aria-hidden="true"></div>
+          <p>Loading LIHTC property data&hellip;</p>
+        </div>
+
+
+        <div id="error-overlay" class="overlay" hidden>
+          <p id="error-message" role="alert">Something went wrong loading property data.</p>
+          <button id="retry-btn" type="button">Retry</button>
+        </div>
+
+
+        <div id="results-list-panel" class="overlay-panel" hidden>
+          <div class="overlay-panel-header">
+            <h2>Results</h2>
+            <button id="results-list-close-btn" type="button" class="overlay-panel-close-btn" aria-label="Close results list">&times;</button>
+          </div>
+          <div id="results-list-search-row">
+            <label for="results-search-input">Search by property name or address</label>
+            <input
+              id="results-search-input"
+              type="text"
+              autocomplete="off"
+              spellcheck="false"
+              placeholder="e.g. Forest View Apts, 401 Tower Rd"
+            />
+          </div>
+          <!-- Filled by results-list.js's render(): a search prompt (no
+               query yet), an explicit "No properties match" message, or the
+               matching rows + pagination controls. -->
+          <div id="results-list-body"></div>
+        </div>
+
+
+        <div id="detail-panel" class="detail-panel" hidden>
+          <button id="detail-panel-close-btn" type="button" aria-label="Close property details">&times;</button>
+          <div id="detail-panel-content"></div>
+        </div>
+      </div>
+    </main>
+
+
+    <footer id="credit-line">
+      <span id="credit-line-text">Source: HUD LIHTC Property Database</span>
+      <a id="credit-line-link" href="data-notes.html">Disclaimers and Data Notes</a>
+    </footer>
+  </div>
+
+
+  <script src="vendor/leaflet-1.9.4/leaflet.js"></script>
+  <script src="vendor/chroma-js-2.4.2/chroma.min.js"></script>
+  <script src="src/utils.js"></script>
+  <script src="src/choropleth.js"></script>
+  <script src="src/url-state.js"></script>
+  <script src="src/results-list.js"></script>
+  <script src="src/csv-export.js"></script>
+  <script src="src/detail-panel.js"></script>
+  <script src="src/map.js"></script>
+  <script src="src/filters.js"></script>
+  <script src="src/credit-line.js"></script>
+</body>
+</html>

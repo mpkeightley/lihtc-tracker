@@ -1,0 +1,20 @@
+{
+  "generatedAt": "2026-12-25T18:28:25+00:00",
+  "hudSourceUrl": "https://www.huduser.gov/lihtc/lihtcpub.zip",
+  "totalProperties": 55345,
+  "unitTotals": {
+    "units": 3847045,
+    "liUnits": 3404162,
+    "adjustedUnits": 3860546,
+    "adjustedLiUnits": 3611592
+  },
+  "excludedUnassignedCount": 0,
+  "nationalOnlyCount": 1,
+  "locationApproximateCount": 2285,
+  "stateCenterCount": 2277,
+  "noPinCount": 2,
+  "nearMissCount": 2,
+  "minYrPis": 1987,
+  "maxYrPis": 2027,
+  "boundaryVintage": "119th Congress (Census GENZ2025 cartographic boundary files)"
+}

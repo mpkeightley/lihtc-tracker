@@ -1,0 +1,25 @@
+# Local environments and tools
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+node_modules/
+.wrangler/
+.env
+.env.*
+.dev.vars*
+*.pem
+*.key
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Downloads, intermediate files and local rebuilds
+pipeline/data/
+rebuild/
+test-results/
+playwright-report/

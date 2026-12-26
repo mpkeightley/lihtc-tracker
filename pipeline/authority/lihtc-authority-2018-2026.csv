@@ -1,0 +1,505 @@
+calendar_year,jurisdiction,jurisdiction_type,irs_population,dollars_per_person,minimum_dollars,formula_branch,base_annual_credit_dollars_unrounded,national_pool_credit_dollars,population_and_rate_source,pool_source
+2018,Alabama,state,4874747,2.70,3105000,population,13161816.90,49984,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Alaska,state,739795,2.70,3105000,minimum,3105000,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,American Samoa,territory,51504,2.70,3105000,minimum,3105000,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Arizona,state,7016270,2.70,3105000,population,18943929.00,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Arkansas,state,3004279,2.70,3105000,population,8111553.30,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,California,state,39536653,2.70,3105000,population,106748963.10,405396,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Colorado,state,5607154,2.70,3105000,population,15139315.80,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Connecticut,state,3588184,2.70,3105000,population,9688096.80,36792,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Delaware,state,961939,2.70,3105000,minimum,3105000,9863,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,District of Columbia,district,693972,2.70,3105000,minimum,3105000,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Florida,state,20984400,2.70,3105000,population,56657880.00,215167,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Georgia,state,10429379,2.70,3105000,population,28159323.30,106939,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Guam,territory,167358,2.70,3105000,minimum,3105000,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Hawaii,state,1427538,2.70,3105000,population,3854352.60,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Idaho,state,1716943,2.70,3105000,population,4635746.10,17605,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Illinois,state,12802023,2.70,3105000,population,34565462.10,131268,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Indiana,state,6666818,2.70,3105000,population,18000408.60,68359,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Iowa,state,3145711,2.70,3105000,population,8493419.70,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Kansas,state,2913123,2.70,3105000,population,7865432.10,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Kentucky,state,4454189,2.70,3105000,population,12026310.30,45672,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Louisiana,state,4684333,2.70,3105000,population,12647699.10,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Maine,state,1335907,2.70,3105000,population,3606948.90,13698,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Maryland,state,6052177,2.70,3105000,population,16340877.90,62057,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Massachusetts,state,6859819,2.70,3105000,population,18521511.30,70338,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Michigan,state,9962311,2.70,3105000,population,26898239.70,102150,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Minnesota,state,5576606,2.70,3105000,population,15056836.20,57181,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Mississippi,state,2984100,2.70,3105000,population,8057070.00,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Missouri,state,6113532,2.70,3105000,population,16506536.40,62686,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Montana,state,1050493,2.70,3105000,minimum,3105000,10771,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Nebraska,state,1920076,2.70,3105000,population,5184205.20,19688,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Nevada,state,2998039,2.70,3105000,population,8094705.30,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,New Hampshire,state,1342795,2.70,3105000,population,3625546.50,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,New Jersey,state,9005644,2.70,3105000,population,24315238.80,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,New Mexico,state,2088070,2.70,3105000,population,5637789.00,21410,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,New York,state,19849399,2.70,3105000,population,53593377.30,203529,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,North Carolina,state,10273419,2.70,3105000,population,27738231.30,105340,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,North Dakota,state,755393,2.70,3105000,minimum,3105000,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Northern Mariana Islands,territory,52263,2.70,3105000,minimum,3105000,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Ohio,state,11658609,2.70,3105000,population,31478244.30,119544,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Oklahoma,state,3930864,2.70,3105000,population,10613332.80,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Oregon,state,4142776,2.70,3105000,population,11185495.20,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Pennsylvania,state,12805537,2.70,3105000,population,34574949.90,131304,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Puerto Rico,territory,3337177,2.70,3105000,population,9010377.90,34218,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Rhode Island,state,1059639,2.70,3105000,minimum,3105000,10865,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,South Carolina,state,5024369,2.70,3105000,population,13565796.30,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,South Dakota,state,869666,2.70,3105000,minimum,3105000,8917,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Tennessee,state,6715984,2.70,3105000,population,18133156.80,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Texas,state,28304596,2.70,3105000,population,76422409.20,290226,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Utah,state,3101833,2.70,3105000,population,8374949.10,31805,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Vermont,state,623657,2.70,3105000,minimum,3105000,6395,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Virginia,state,8470020,2.70,3105000,population,22869054.00,86849,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,"Virgin Islands, U.S.",territory,107268,2.70,3105000,minimum,3105000,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Washington,state,7405743,2.70,3105000,population,19995506.10,75936,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,West Virginia,state,1815857,2.70,3105000,population,4902813.90,18619,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Wisconsin,state,5795483,2.70,3105000,population,15647804.10,59425,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2018,Wyoming,state,579315,2.70,3105000,minimum,3105000,0,https://www.irs.gov/pub/irs-irbs/irb18-21.pdf,https://www.irs.gov/irb/2018-47_IRB
+2019,Alabama,state,4887871,2.75625,3166875,population,13472194.44375,50449,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Alaska,state,737438,2.75625,3166875,minimum,3166875,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,American Samoa,territory,50826,2.75625,3166875,minimum,3166875,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Arizona,state,7171646,2.75625,3166875,population,19766849.28750,74020,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Arkansas,state,3013825,2.75625,3166875,population,8306855.15625,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,California,state,39557045,2.75625,3166875,population,109029105.28125,408277,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Colorado,state,5695564,2.75625,3166875,population,15698398.27500,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Connecticut,state,3572665,2.75625,3166875,population,9847157.90625,36874,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Delaware,state,967171,2.75625,3166875,minimum,3166875,9982,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,District of Columbia,district,702455,2.75625,3166875,minimum,3166875,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Florida,state,21299325,2.75625,3166875,population,58706264.53125,219835,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Georgia,state,10519475,2.75625,3166875,population,28994302.96875,108574,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Guam,territory,167772,2.75625,3166875,minimum,3166875,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Hawaii,state,1420491,2.75625,3166875,population,3915228.31875,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Idaho,state,1754208,2.75625,3166875,population,4835035.80000,18106,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Illinois,state,12741080,2.75625,3166875,population,35117601.75000,131504,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Indiana,state,6691878,2.75625,3166875,population,18444488.73750,69068,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Iowa,state,3156145,2.75625,3166875,population,8699124.65625,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Kansas,state,2911505,2.75625,3166875,population,8024835.65625,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Kentucky,state,4468402,2.75625,3166875,population,12316033.01250,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Louisiana,state,4659978,2.75625,3166875,population,12844064.36250,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Maine,state,1338404,2.75625,3166875,population,3688976.02500,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Maryland,state,6042718,2.75625,3166875,population,16655241.48750,62368,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Massachusetts,state,6902149,2.75625,3166875,population,19024048.18125,71239,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Michigan,state,9995915,2.75625,3166875,population,27551240.71875,103170,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Minnesota,state,5611179,2.75625,3166875,population,15465812.11875,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Mississippi,state,2986530,2.75625,3166875,population,8231623.31250,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Missouri,state,6126452,2.75625,3166875,population,16886033.32500,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Montana,state,1062305,2.75625,3166875,minimum,3166875,10964,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Nebraska,state,1929268,2.75625,3166875,population,5317544.92500,19912,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Nevada,state,3034392,2.75625,3166875,population,8363542.95000,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,New Hampshire,state,1356458,2.75625,3166875,population,3738737.36250,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,New Jersey,state,8908520,2.75625,3166875,population,24554108.25000,91947,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,New Mexico,state,2095428,2.75625,3166875,population,5775523.42500,21627,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,New York,state,19542209,2.75625,3166875,population,53863213.55625,201700,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,North Carolina,state,10383620,2.75625,3166875,population,28619852.62500,107172,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,North Dakota,state,760077,2.75625,3166875,minimum,3166875,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Northern Mariana Islands,territory,51994,2.75625,3166875,minimum,3166875,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Ohio,state,11689442,2.75625,3166875,population,32219024.51250,120649,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Oklahoma,state,3943079,2.75625,3166875,population,10868111.49375,40697,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Oregon,state,4190713,2.75625,3166875,population,11550652.70625,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Pennsylvania,state,12807060,2.75625,3166875,population,35299459.12500,132185,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Puerto Rico,territory,3195153,2.75625,3166875,population,8806640.45625,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Rhode Island,state,1057315,2.75625,3166875,minimum,3166875,10913,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,South Carolina,state,5084127,2.75625,3166875,population,14013125.04375,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,South Dakota,state,882235,2.75625,3166875,minimum,3166875,9106,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Tennessee,state,6770010,2.75625,3166875,population,18659840.06250,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Texas,state,28701845,2.75625,3166875,population,79109460.28125,296238,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Utah,state,3161105,2.75625,3166875,population,8712795.65625,32627,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Vermont,state,626299,2.75625,3166875,minimum,3166875,6464,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Virginia,state,8517685,2.75625,3166875,population,23476869.28125,87913,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,"Virgin Islands, U.S.",territory,106977,2.75625,3166875,minimum,3166875,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Washington,state,7535591,2.75625,3166875,population,20769972.69375,77777,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,West Virginia,state,1805832,2.75625,3166875,population,4977324.45000,18638,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Wisconsin,state,5813568,2.75625,3166875,population,16023646.80000,60003,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2019,Wyoming,state,577737,2.75625,3166875,minimum,3166875,0,https://www.irs.gov/pub/irs-irbs/irb19-12.pdf,https://www.irs.gov/irb/2019-44_IRB
+2020,Alabama,state,4903185,2.8125,3217500,population,13790207.8125,58538,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Alaska,state,731545,2.8125,3217500,minimum,3217500,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,American Samoa,territory,50135,2.8125,3217500,minimum,3217500,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Arizona,state,7278717,2.8125,3217500,population,20471391.5625,86900,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Arkansas,state,3017804,2.8125,3217500,population,8487573.7500,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,California,state,39512223,2.8125,3217500,population,111128127.1875,471731,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Colorado,state,5758736,2.8125,3217500,population,16196445.0000,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Connecticut,state,3565287,2.8125,3217500,population,10027369.6875,42565,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Delaware,state,973764,2.8125,3217500,minimum,3217500,11626,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,District of Columbia,district,705749,2.8125,3217500,minimum,3217500,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Florida,state,21477737,2.8125,3217500,population,60406135.3125,256420,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Georgia,state,10617423,2.8125,3217500,population,29861502.1875,126760,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Guam,territory,168147,2.8125,3217500,minimum,3217500,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Hawaii,state,1415872,2.8125,3217500,population,3982140.0000,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Idaho,state,1787065,2.8125,3217500,population,5026120.3125,21336,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Illinois,state,12671821,2.8125,3217500,population,35639496.5625,151287,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Indiana,state,6732219,2.8125,3217500,population,18934365.9375,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Iowa,state,3155070,2.8125,3217500,population,8873634.3750,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Kansas,state,2913314,2.8125,3217500,population,8193695.6250,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Kentucky,state,4467673,2.8125,3217500,population,12565330.3125,53339,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Louisiana,state,4648794,2.8125,3217500,population,13074733.1250,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Maine,state,1344212,2.8125,3217500,population,3780596.2500,16048,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Maryland,state,6045680,2.8125,3217500,population,17003475.0000,72179,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Massachusetts,state,6892503,2.8125,3217500,population,19385164.6875,82289,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Michigan,state,9986857,2.8125,3217500,population,28088035.3125,119232,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Minnesota,state,5639632,2.8125,3217500,population,15861465.0000,67331,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Mississippi,state,2976149,2.8125,3217500,population,8370419.0625,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Missouri,state,6137428,2.8125,3217500,population,17261516.2500,73274,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Montana,state,1068778,2.8125,3217500,minimum,3217500,12760,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Nebraska,state,1934408,2.8125,3217500,population,5440522.5000,23095,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Nevada,state,3080156,2.8125,3217500,population,8662938.7500,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,New Hampshire,state,1359711,2.8125,3217500,population,3824187.1875,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,New Jersey,state,8882190,2.8125,3217500,population,24981159.3750,106043,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,New Mexico,state,2096829,2.8125,3217500,population,5897331.5625,25034,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,New York,state,19453561,2.8125,3217500,population,54713140.3125,232253,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,North Carolina,state,10488084,2.8125,3217500,population,29497736.2500,125216,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,North Dakota,state,762062,2.8125,3217500,minimum,3217500,9098,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Northern Mariana Islands,territory,51718,2.8125,3217500,minimum,3217500,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Ohio,state,11689100,2.8125,3217500,population,32875593.7500,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Oklahoma,state,3956971,2.8125,3217500,population,11128980.9375,47242,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Oregon,state,4217737,2.8125,3217500,population,11862385.3125,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Pennsylvania,state,12801989,2.8125,3217500,population,36005594.0625,152841,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Puerto Rico,territory,3193694,2.8125,3217500,population,8982264.3750,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Rhode Island,state,1059361,2.8125,3217500,minimum,3217500,12648,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,South Carolina,state,5148714,2.8125,3217500,population,14480758.1250,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,South Dakota,state,884659,2.8125,3217500,minimum,3217500,10562,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Tennessee,state,6829174,2.8125,3217500,population,19207051.8750,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Texas,state,28995881,2.8125,3217500,population,81550915.3125,346178,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Utah,state,3205958,2.8125,3217500,population,9016756.8750,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Vermont,state,623989,2.8125,3217500,minimum,3217500,7450,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Virginia,state,8535519,2.8125,3217500,population,24006147.1875,101904,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,"Virgin Islands, U.S.",territory,106631,2.8125,3217500,minimum,3217500,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Washington,state,7614893,2.8125,3217500,population,21416886.5625,90913,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,West Virginia,state,1792147,2.8125,3217500,population,5040413.4375,21396,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Wisconsin,state,5822434,2.8125,3217500,population,16375595.6250,69513,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2020,Wyoming,state,578759,2.8125,3217500,minimum,3217500,0,https://www.irs.gov/irb/2020-10_IRB,https://www.irs.gov/irb/2020-41_IRB
+2021,Alabama,state,4921532,2.8125,3245625,population,13841808.7500,169738,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Alaska,state,731158,2.8125,3245625,minimum,3245625,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,American Samoa,territory,47392,2.8125,3245625,minimum,3245625,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Arizona,state,7421401,2.8125,3245625,population,20872690.3125,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Arkansas,state,3030522,2.8125,3245625,population,8523343.1250,104519,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,California,state,39368078,2.8125,3245625,population,110722719.3750,1357757,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Colorado,state,5807719,2.8125,3245625,population,16334209.6875,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Connecticut,state,3557006,2.8125,3245625,population,10004079.3750,122677,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Delaware,state,986809,2.8125,3245625,minimum,3245625,34034,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,District of Columbia,district,712816,2.8125,3245625,minimum,3245625,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Florida,state,21733312,2.8125,3245625,population,61124940.0000,749555,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Georgia,state,10710017,2.8125,3245625,population,30121922.8125,369375,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Guam,territory,168489,2.8125,3245625,minimum,3245625,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Hawaii,state,1407006,2.8125,3245625,population,3957204.3750,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Idaho,state,1826913,2.8125,3245625,population,5138192.8125,63008,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Illinois,state,12587530,2.8125,3245625,population,35402428.1250,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Indiana,state,6754953,2.8125,3245625,population,18998305.3125,232970,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Iowa,state,3163561,2.8125,3245625,population,8897515.3125,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Kansas,state,2913805,2.8125,3245625,population,8195076.5625,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Kentucky,state,4477251,2.8125,3245625,population,12592268.4375,154415,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Louisiana,state,4645318,2.8125,3245625,population,13064956.8750,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Maine,state,1350141,2.8125,3245625,population,3797271.5625,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Maryland,state,6055802,2.8125,3245625,population,17031943.1250,208857,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Massachusetts,state,6893574,2.8125,3245625,population,19388176.8750,237751,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Michigan,state,9966555,2.8125,3245625,population,28030935.9375,343734,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Minnesota,state,5657342,2.8125,3245625,population,15911274.3750,195115,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Mississippi,state,2966786,2.8125,3245625,population,8344085.6250,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Missouri,state,6151548,2.8125,3245625,population,17301228.7500,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Montana,state,1080577,2.8125,3245625,minimum,3245625,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Nebraska,state,1937552,2.8125,3245625,population,5449365.0000,66824,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Nevada,state,3138259,2.8125,3245625,population,8826353.4375,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,New Hampshire,state,1366275,2.8125,3245625,population,3842648.4375,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,New Jersey,state,8882371,2.8125,3245625,population,24981668.4375,306342,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,New Mexico,state,2106319,2.8125,3245625,population,5924022.1875,72644,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,New York,state,19336776,2.8125,3245625,population,54384682.5000,666902,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,North Carolina,state,10600823,2.8125,3245625,population,29814814.6875,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,North Dakota,state,765309,2.8125,3245625,minimum,3245625,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Northern Mariana Islands,territory,51851,2.8125,3245625,minimum,3245625,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Ohio,state,11693217,2.8125,3245625,population,32887172.8125,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Oklahoma,state,3980783,2.8125,3245625,population,11195952.1875,137292,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Oregon,state,4241507,2.8125,3245625,population,11929238.4375,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Pennsylvania,state,12783254,2.8125,3245625,population,35952901.8750,440879,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Puerto Rico,territory,3193694,2.8125,3245625,population,8982264.3750,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Rhode Island,state,1057125,2.8125,3245625,minimum,3245625,36459,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,South Carolina,state,5218040,2.8125,3245625,population,14675737.5000,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,South Dakota,state,892717,2.8125,3245625,minimum,3245625,30789,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Tennessee,state,6886834,2.8125,3245625,population,19369220.6250,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Texas,state,29360759,2.8125,3245625,population,82577134.6875,1012617,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Utah,state,3249879,2.8125,3245625,population,9140284.6875,112084,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Vermont,state,623347,2.8125,3245625,minimum,3245625,21498,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Virginia,state,8590563,2.8125,3245625,population,24160958.4375,296278,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,"Virgin Islands, U.S.",territory,106290,2.8125,3245625,minimum,3245625,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Washington,state,7693612,2.8125,3245625,population,21638283.7500,265343,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,West Virginia,state,1784787,2.8125,3245625,population,5019713.4375,61555,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Wisconsin,state,5832655,2.8125,3245625,population,16404342.1875,201161,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2021,Wyoming,state,582328,2.8125,3245625,minimum,3245625,0,https://www.irs.gov/irb/2021-11_IRB,https://www.irs.gov/irb/2021-42_IRB
+2022,Alabama,state,5039877,2.60,2975000,population,13103680.20,126203,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Alaska,state,732673,2.60,2975000,minimum,2975000,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,American Samoa,territory,46366,2.60,2975000,minimum,2975000,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Arizona,state,7276316,2.60,2975000,population,18918421.60,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Arkansas,state,3025891,2.60,2975000,population,7867316.60,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,California,state,39237836,2.60,2975000,population,102018373.60,982548,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Colorado,state,5812069,2.60,2975000,population,15111379.40,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Connecticut,state,3605597,2.60,2975000,population,9374552.20,90287,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Delaware,state,1003384,2.60,2975000,minimum,2975000,25126,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,District of Columbia,district,670050,2.60,2975000,minimum,2975000,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Florida,state,21781128,2.60,2975000,population,56630932.80,545418,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Georgia,state,10799566,2.60,2975000,population,28078871.60,270430,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Guam,territory,168801,2.60,2975000,minimum,2975000,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Hawaii,state,1441553,2.60,2975000,population,3748037.80,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Idaho,state,1900923,2.60,2975000,population,4942399.80,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Illinois,state,12671469,2.60,2975000,population,32945819.40,317304,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Indiana,state,6805985,2.60,2975000,population,17695561.00,170428,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Iowa,state,3193079,2.60,2975000,population,8302005.40,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Kansas,state,2934582,2.60,2975000,population,7629913.20,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Kentucky,state,4509394,2.60,2975000,population,11724424.40,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Louisiana,state,4624047,2.60,2975000,population,12022522.20,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Maine,state,1372247,2.60,2975000,population,3567842.20,34362,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Maryland,state,6165129,2.60,2975000,population,16029335.40,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Massachusetts,state,6984723,2.60,2975000,population,18160279.80,174903,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Michigan,state,10050811,2.60,2975000,population,26132108.60,251681,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Minnesota,state,5707390,2.60,2975000,population,14839214.00,142918,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Mississippi,state,2949965,2.60,2975000,population,7669909.00,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Missouri,state,6168187,2.60,2975000,population,16037286.20,154457,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Montana,state,1104271,2.60,2975000,minimum,2975000,27652,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Nebraska,state,1963692,2.60,2975000,population,5105599.20,49172,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Nevada,state,3143991,2.60,2975000,population,8174376.60,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,New Hampshire,state,1388992,2.60,2975000,population,3611379.20,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,New Jersey,state,9267130,2.60,2975000,population,24094538.00,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,New Mexico,state,2115877,2.60,2975000,population,5501280.20,52983,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,New York,state,19835913,2.60,2975000,population,51573373.80,496708,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,North Carolina,state,10551162,2.60,2975000,population,27433021.20,264210,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,North Dakota,state,774948,2.60,2975000,minimum,2975000,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Northern Mariana Islands,territory,51659,2.60,2975000,minimum,2975000,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Ohio,state,11780017,2.60,2975000,population,30628044.20,294981,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Oklahoma,state,3986639,2.60,2975000,population,10365261.40,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Oregon,state,4246155,2.60,2975000,population,11040003.00,106327,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Pennsylvania,state,12964056,2.60,2975000,population,33706545.60,324631,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Puerto Rico,territory,3263584,2.60,2975000,population,8485318.40,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Rhode Island,state,1095610,2.60,2975000,minimum,2975000,27435,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,South Carolina,state,5190705,2.60,2975000,population,13495833.00,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,South Dakota,state,895376,2.60,2975000,minimum,2975000,22421,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Tennessee,state,6975218,2.60,2975000,population,18135566.80,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Texas,state,29527941,2.60,2975000,population,76772646.60,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Utah,state,3337975,2.60,2975000,population,8678735.00,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Vermont,state,645570,2.60,2975000,minimum,2975000,16166,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Virginia,state,8642274,2.60,2975000,population,22469912.40,216410,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,"Virgin Islands, U.S.",territory,105870,2.60,2975000,minimum,2975000,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Washington,state,7738692,2.60,2975000,population,20120599.20,193783,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,West Virginia,state,1782959,2.60,2975000,population,4635693.40,44647,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Wisconsin,state,5895908,2.60,2975000,population,15329360.80,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2022,Wyoming,state,578803,2.60,2975000,minimum,2975000,0,https://www.irs.gov/irb/2022-12_IRB,https://www.irs.gov/irb/2022-43_IRB
+2023,Alabama,state,5074296,2.75,3185000,population,13954314.00,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Alaska,state,733583,2.75,3185000,minimum,3185000,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,American Samoa,territory,45443,2.75,3185000,minimum,3185000,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Arizona,state,7359197,2.75,3185000,population,20237791.75,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Arkansas,state,3045637,2.75,3185000,population,8375501.75,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,California,state,39029342,2.75,3185000,population,107330690.50,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Colorado,state,5839926,2.75,3185000,population,16059796.50,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Connecticut,state,3626205,2.75,3185000,population,9972063.75,54370,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Delaware,state,1018396,2.75,3185000,minimum,3185000,15269,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,District of Columbia,district,671803,2.75,3185000,minimum,3185000,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Florida,state,22244823,2.75,3185000,population,61173263.25,333529,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Georgia,state,10912876,2.75,3185000,population,30010409.00,163623,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Guam,territory,169086,2.75,3185000,minimum,3185000,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Hawaii,state,1440196,2.75,3185000,population,3960539.00,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Idaho,state,1939033,2.75,3185000,population,5332340.75,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Illinois,state,12582032,2.75,3185000,population,34600588.00,188649,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Indiana,state,6833037,2.75,3185000,population,18790851.75,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Iowa,state,3200517,2.75,3185000,population,8801421.75,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Kansas,state,2937150,2.75,3185000,population,8077162.50,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Kentucky,state,4512310,2.75,3185000,population,12408852.50,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Louisiana,state,4590241,2.75,3185000,population,12623162.75,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Maine,state,1385340,2.75,3185000,population,3809685.00,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Maryland,state,6164660,2.75,3185000,population,16952815.00,92430,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Massachusetts,state,6981974,2.75,3185000,population,19200428.50,104684,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Michigan,state,10034113,2.75,3185000,population,27593810.75,150447,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Minnesota,state,5717184,2.75,3185000,population,15722256.00,85721,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Mississippi,state,2940057,2.75,3185000,population,8085156.75,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Missouri,state,6177957,2.75,3185000,population,16989381.75,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Montana,state,1122867,2.75,3185000,minimum,3185000,16836,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Nebraska,state,1967923,2.75,3185000,population,5411788.25,29506,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Nevada,state,3177772,2.75,3185000,population,8738873.00,47646,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,New Hampshire,state,1395231,2.75,3185000,population,3836885.25,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,New Jersey,state,9261699,2.75,3185000,population,25469672.25,138866,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,New Mexico,state,2113344,2.75,3185000,population,5811696.00,31686,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,New York,state,19677151,2.75,3185000,population,54112165.25,295030,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,North Carolina,state,10698973,2.75,3185000,population,29422175.75,160415,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,North Dakota,state,779261,2.75,3185000,minimum,3185000,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Northern Mariana Islands,territory,51475,2.75,3185000,minimum,3185000,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Ohio,state,11756058,2.75,3185000,population,32329159.50,176265,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Oklahoma,state,4019800,2.75,3185000,population,11054450.00,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Oregon,state,4240137,2.75,3185000,population,11660376.75,63575,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Pennsylvania,state,12972008,2.75,3185000,population,35673022.00,194496,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Puerto Rico,territory,3221789,2.75,3185000,population,8859919.75,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Rhode Island,state,1093734,2.75,3185000,minimum,3185000,16399,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,South Carolina,state,5282634,2.75,3185000,population,14527243.50,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,South Dakota,state,909824,2.75,3185000,minimum,3185000,13641,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Tennessee,state,7051339,2.75,3185000,population,19391182.25,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Texas,state,30029572,2.75,3185000,population,82581323.00,450249,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Utah,state,3380800,2.75,3185000,population,9297200.00,50690,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Vermont,state,647064,2.75,3185000,minimum,3185000,9702,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Virginia,state,8683619,2.75,3185000,population,23879952.25,130198,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,"Virgin Islands, U.S.",territory,105413,2.75,3185000,minimum,3185000,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Washington,state,7785786,2.75,3185000,population,21410911.50,116736,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,West Virginia,state,1775156,2.75,3185000,population,4881679.00,26616,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Wisconsin,state,5892539,2.75,3185000,population,16204482.25,88350,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2023,Wyoming,state,581381,2.75,3185000,minimum,3185000,0,https://www.irs.gov/irb/2023-12_IRB,https://www.irs.gov/irb/2023-41_IRB
+2024,Alabama,state,5108468,2.90,3360000,population,14814557.20,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Alaska,state,733406,2.90,3360000,minimum,3360000,10879,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,American Samoa,territory,44620,2.90,3360000,minimum,3360000,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Arizona,state,7431344,2.90,3360000,population,21550897.60,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Arkansas,state,3067732,2.90,3360000,population,8896422.80,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,California,state,38965193,2.90,3360000,population,112999059.70,577985,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Colorado,state,5877610,2.90,3360000,population,17045069.00,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Connecticut,state,3617176,2.90,3360000,population,10489810.40,53655,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Delaware,state,1031890,2.90,3360000,minimum,3360000,15306,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,District of Columbia,district,678972,2.90,3360000,minimum,3360000,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Florida,state,22610726,2.90,3360000,population,65571105.40,335393,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Georgia,state,11029227,2.90,3360000,population,31984758.30,163601,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Guam,territory,169330,2.90,3360000,minimum,3360000,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Hawaii,state,1435138,2.90,3360000,population,4161900.20,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Idaho,state,1964726,2.90,3360000,population,5697705.40,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Illinois,state,12549689,2.90,3360000,population,36394098.10,186154,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Indiana,state,6862199,2.90,3360000,population,19900377.10,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Iowa,state,3207004,2.90,3360000,population,9300311.60,47571,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Kansas,state,2940546,2.90,3360000,population,8527583.40,43618,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Kentucky,state,4526154,2.90,3360000,population,13125846.60,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Louisiana,state,4573749,2.90,3360000,population,13263872.10,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Maine,state,1395722,2.90,3360000,population,4047593.80,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Maryland,state,6180253,2.90,3360000,population,17922733.70,91674,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Massachusetts,state,7001399,2.90,3360000,population,20304057.10,103854,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Michigan,state,10037261,2.90,3360000,population,29108056.90,148886,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Minnesota,state,5737915,2.90,3360000,population,16639953.50,85113,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Mississippi,state,2939690,2.90,3360000,population,8525101.00,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Missouri,state,6196156,2.90,3360000,population,17968852.40,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Montana,state,1132812,2.90,3360000,minimum,3360000,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Nebraska,state,1978379,2.90,3360000,population,5737299.10,29346,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Nevada,state,3194176,2.90,3360000,population,9263110.40,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,New Hampshire,state,1402054,2.90,3360000,population,4065956.60,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,New Jersey,state,9290841,2.90,3360000,population,26943438.90,137815,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,New Mexico,state,2114371,2.90,3360000,population,6131675.90,31363,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,New York,state,19571216,2.90,3360000,population,56756526.40,290307,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,North Carolina,state,10835491,2.90,3360000,population,31422923.90,160727,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,North Dakota,state,783926,2.90,3360000,minimum,3360000,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Northern Mariana Islands,territory,51295,2.90,3360000,minimum,3360000,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Ohio,state,11785935,2.90,3360000,population,34179211.50,174825,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Oklahoma,state,4053824,2.90,3360000,population,11756089.60,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Oregon,state,4233358,2.90,3360000,population,12276738.20,62795,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Pennsylvania,state,12961683,2.90,3360000,population,37588880.70,192266,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Puerto Rico,territory,3205691,2.90,3360000,population,9296503.90,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Rhode Island,state,1095962,2.90,3360000,minimum,3360000,16257,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,South Carolina,state,5373555,2.90,3360000,population,15583309.50,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,South Dakota,state,919318,2.90,3360000,minimum,3360000,13637,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Tennessee,state,7126489,2.90,3360000,population,20666818.10,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Texas,state,30503301,2.90,3360000,population,88459572.90,452467,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Utah,state,3417734,2.90,3360000,population,9911428.60,50697,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Vermont,state,647464,2.90,3360000,minimum,3360000,9604,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Virginia,state,8715698,2.90,3360000,population,25275524.20,129283,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,"Virgin Islands, U.S.",territory,104917,2.90,3360000,minimum,3360000,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Washington,state,7812880,2.90,3360000,population,22657352.00,115891,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,West Virginia,state,1770071,2.90,3360000,population,5133205.90,26256,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Wisconsin,state,5910955,2.90,3360000,population,17141769.50,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2024,Wyoming,state,584057,2.90,3360000,minimum,3360000,0,https://www.irs.gov/irb/2024-12_IRB,https://www.irs.gov/irb/2024-47_IRB
+2025,Alabama,state,5157699,3.00,3455000,population,15473097.00,312546,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Alaska,state,740133,3.00,3455000,minimum,3455000,44851,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,American Samoa,territory,43895,3.00,3455000,minimum,3455000,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Arizona,state,7582384,3.00,3455000,population,22747152.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Arkansas,state,3088354,3.00,3455000,population,9265062.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,California,state,39431263,3.00,3455000,population,118293789.00,2389455,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Colorado,state,5957493,3.00,3455000,population,17872479.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Connecticut,state,3675069,3.00,3455000,population,11025207.00,222702,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Delaware,state,1051917,3.00,3455000,minimum,3455000,63744,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,District of Columbia,district,702250,3.00,3455000,minimum,3455000,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Florida,state,23372215,3.00,3455000,population,70116645.00,1416309,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Georgia,state,11180878,3.00,3455000,population,33542634.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Guam,territory,169532,3.00,3455000,minimum,3455000,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Hawaii,state,1446146,3.00,3455000,population,4338438.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Idaho,state,2001619,3.00,3455000,population,6004857.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Illinois,state,12710158,3.00,3455000,population,38130474.00,770210,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Indiana,state,6924275,3.00,3455000,population,20772825.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Iowa,state,3241488,3.00,3455000,population,9724464.00,196428,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Kansas,state,2970606,3.00,3455000,population,8911818.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Kentucky,state,4588372,3.00,3455000,population,13765116.00,278046,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Louisiana,state,4597740,3.00,3455000,population,13793220.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Maine,state,1405012,3.00,3455000,population,4215036.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Maryland,state,6263220,3.00,3455000,population,18789660.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Massachusetts,state,7136171,3.00,3455000,population,21408513.00,432437,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Michigan,state,10140459,3.00,3455000,population,30421377.00,614491,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Minnesota,state,5793151,3.00,3455000,population,17379453.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Mississippi,state,2943045,3.00,3455000,population,8829135.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Missouri,state,6245466,3.00,3455000,population,18736398.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Montana,state,1137233,3.00,3455000,minimum,3455000,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Nebraska,state,2005465,3.00,3455000,population,6016395.00,121527,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Nevada,state,3267467,3.00,3455000,population,9802401.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,New Hampshire,state,1409032,3.00,3455000,population,4227096.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,New Jersey,state,9500851,3.00,3455000,population,28502553.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,New Mexico,state,2130256,3.00,3455000,population,6390768.00,129089,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,New York,state,19867248,3.00,3455000,population,59601744.00,1203915,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,North Carolina,state,11046024,3.00,3455000,population,33138072.00,669367,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,North Dakota,state,796568,3.00,3455000,minimum,3455000,48270,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Northern Mariana Islands,territory,51118,3.00,3455000,minimum,3455000,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Ohio,state,11883304,3.00,3455000,population,35649912.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Oklahoma,state,4095393,3.00,3455000,population,12286179.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Oregon,state,4272371,3.00,3455000,population,12817113.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Pennsylvania,state,13078751,3.00,3455000,population,39236253.00,792546,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Puerto Rico,territory,3203295,3.00,3455000,population,9609885.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Rhode Island,state,1112308,3.00,3455000,minimum,3455000,67404,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,South Carolina,state,5478831,3.00,3455000,population,16436493.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,South Dakota,state,924669,3.00,3455000,minimum,3455000,56033,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Tennessee,state,7227750,3.00,3455000,population,21683250.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Texas,state,31290831,3.00,3455000,population,93872493.00,1896161,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Utah,state,3503613,3.00,3455000,population,10510839.00,212312,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Vermont,state,648493,3.00,3455000,minimum,3455000,39297,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Virginia,state,8811195,3.00,3455000,population,26433585.00,533941,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,"Virgin Islands, U.S.",territory,104377,3.00,3455000,minimum,3455000,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Washington,state,7958180,3.00,3455000,population,23874540.00,482250,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,West Virginia,state,1769979,3.00,3455000,population,5309937.00,107257,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Wisconsin,state,5960975,3.00,3455000,population,17882925.00,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2025,Wyoming,state,587618,3.00,3455000,minimum,3455000,0,https://www.irs.gov/irb/2025-16_IRB,https://www.irs.gov/pub/irs-drop/rp-26-09.pdf
+2026,Alabama,state,5193088,3.416,3953600,population,17739588.608,154515,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Alaska,state,737270,3.416,3953600,minimum,3953600,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,American Samoa,territory,43268,3.416,3953600,minimum,3953600,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Arizona,state,7623818,3.416,3953600,population,26042962.288,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Arkansas,state,3114791,3.416,3953600,population,10640126.056,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,California,state,39355309,3.416,3953600,population,134437735.544,1170974,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Colorado,state,6012561,3.416,3953600,population,20538908.376,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Connecticut,state,3688496,3.416,3953600,population,12599902.336,109747,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Delaware,state,1059952,3.416,3953600,minimum,3953600,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,District of Columbia,district,693645,3.416,3953600,minimum,3953600,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Florida,state,23462518,3.416,3953600,population,80147961.488,698101,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Georgia,state,11302748,3.416,3953600,population,38610187.168,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Guam,territory,169691,3.416,3953600,minimum,3953600,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Hawaii,state,1432820,3.416,3953600,population,4894513.120,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Idaho,state,2029733,3.416,3953600,population,6933567.928,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Illinois,state,12719141,3.416,3953600,population,43448585.656,378444,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Indiana,state,6973333,3.416,3953600,population,23820905.528,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Iowa,state,3238387,3.416,3953600,population,11062329.992,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Kansas,state,2977220,3.416,3953600,population,10170183.520,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Kentucky,state,4606864,3.416,3953600,population,15737047.424,137072,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Louisiana,state,4618189,3.416,3953600,population,15775733.624,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Maine,state,1414874,3.416,3953600,population,4833209.584,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Maryland,state,6265347,3.416,3953600,population,21402425.352,186419,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Massachusetts,state,7154084,3.416,3953600,population,24438350.944,212862,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Michigan,state,10127884,3.416,3953600,population,34596851.744,301344,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Minnesota,state,5830405,3.416,3953600,population,19916663.480,173477,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Mississippi,state,2954160,3.416,3953600,population,10091410.560,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Missouri,state,6270541,3.416,3953600,population,21420168.056,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Montana,state,1144694,3.416,3953600,minimum,3953600,34059,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Nebraska,state,2018006,3.416,3953600,population,6893508.496,60044,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Nevada,state,3282188,3.416,3953600,population,11211954.208,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,New Hampshire,state,1415342,3.416,3953600,population,4834808.272,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,New Jersey,state,9548215,3.416,3953600,population,32616702.440,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,New Mexico,state,2125498,3.416,3953600,population,7260701.168,63242,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,New York,state,20002427,3.416,3953600,population,68328290.632,595150,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,North Carolina,state,11197968,3.416,3953600,population,38252258.688,333183,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,North Dakota,state,799358,3.416,3953600,minimum,3953600,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Northern Mariana Islands,territory,50946,3.416,3953600,minimum,3953600,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Ohio,state,11900510,3.416,3953600,population,40652142.160,354087,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Oklahoma,state,4123288,3.416,3953600,population,14085151.808,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Oregon,state,4273586,3.416,3953600,population,14598569.776,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Pennsylvania,state,13059432,3.416,3953600,population,44611019.712,388569,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Puerto Rico,territory,3184835,3.416,3953600,population,10879396.360,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Rhode Island,state,1114521,3.416,3953600,minimum,3953600,33161,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,South Carolina,state,5570274,3.416,3953600,population,19028055.984,165737,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,South Dakota,state,935094,3.416,3953600,minimum,3953600,27823,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Tennessee,state,7315076,3.416,3953600,population,24988299.616,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Texas,state,31709821,3.416,3953600,population,108320748.536,943491,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Utah,state,3538904,3.416,3953600,population,12088896.064,105296,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Vermont,state,644663,3.416,3953600,minimum,3953600,19181,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Virginia,state,8880107,3.416,3953600,population,30334445.512,264218,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,"Virgin Islands, U.S.",territory,103792,3.416,3953600,minimum,3953600,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Washington,state,8001020,3.416,3953600,population,27331484.320,238062,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,West Virginia,state,1766147,3.416,3953600,population,6033158.152,52550,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Wisconsin,state,5972787,3.416,3953600,population,20403040.392,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf
+2026,Wyoming,state,588753,3.416,3953600,minimum,3953600,0,https://www.irs.gov/irb/2026-15_IRB,https://www.irs.gov/pub/irs-drop/rp-26-38.pdf

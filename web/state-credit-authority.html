@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>State Credit Authority - LIHTC Tracker</title>
+    <link rel="stylesheet" href="src/styles.css" />
+    <link rel="stylesheet" href="src/authority.css" />
+  </head>
+  <body>
+    <header id="app-header">
+      <div id="app-title">LIHTC Tracker</div>
+      <nav id="tracker-nav" data-page="authority" aria-label="Tracker pages"></nav>
+    </header>
+    <script src="src/navigation.js"></script>
+    <main id="authority">
+      <div class="heading">
+        <div class="row apart">
+          <h1>State Credit Authority</h1>
+          <div class="row actions" hidden>
+            <button class="action tabulate" type="button">View table</button>
+            <a class="action download" download="state-credit-authority.csv"
+              ><svg
+                width="15"
+                height="15"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                aria-hidden="true"
+              >
+                <path d="M10 1v12m-5-5 5 5 5-5M2 12v6h16v-6" /></svg
+              >Download CSV</a
+            >
+          </div>
+        </div>
+        <p class="intro">
+          Explore annual LIHTC credit authority for a state or territory, follow national trends,
+          or compare two jurisdictions side by side.
+          <span>Figures show regular formula authority in nominal dollars. Project awards and the
+          full state credit ceiling are separate measures.</span>
+        </p>
+      </div>
+      <div id="workspace" hidden>
+        <div class="modebar">
+          <div class="modes" role="tablist" aria-label="Authority views">
+            <button
+              type="button"
+              id="view-0"
+              role="tab"
+              aria-controls="authority-results"
+              data-view="0"
+              aria-selected="true"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 20 20"
+                fill="none"
+                stroke="currentColor"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="1.7"
+                aria-hidden="true"
+              >
+                <path d="M2 2v15h16M5 13l4-5 3 2 6-7" /></svg
+              >Trend Explorer
+            </button>
+            <button
+              type="button"
+              id="view-1"
+              role="tab"
+              aria-controls="authority-results"
+              data-view="1"
+              aria-selected="false"
+            >
+              <svg
+                width="18"
+                height="18"
+                viewBox="0 0 20 20"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <rect x="1" y="7" width="3" height="10" rx=".6" />
+                <rect x="5.3" y="11" width="3" height="6" rx=".6" />
+                <rect x="11.7" y="2" width="3" height="15" rx=".6" />
+                <rect x="16" y="6" width="3" height="11" rx=".6" /></svg
+              >State Comparison
+            </button>
+          </div>
+          <label class="selector year"
+            >Summary year
+            <select id="authority-year"></select
+          ></label>
+        </div>
+        <p class="notice" id="place-notice" hidden></p>
+        <section class="content" id="authority-results" role="tabpanel" aria-labelledby="view-0">
+          <div class="split">
+            <div>
+              <div class="trend-summary">
+                <label class="selector pick">
+                  Select a state, territory or national total
+                  <select id="trend-place"></select>
+                </label>
+                <div class="headline" aria-live="polite" aria-atomic="true"></div>
+              </div>
+              <div class="trend-slot"></div>
+            </div>
+            <aside class="side" aria-label="Annual rankings">
+              <div class="row apart">
+                <h2 class="ranktitle"></h2>
+                <div class="row pager">
+                  <button aria-label="Previous rankings" data-page="-1">‹</button
+                  ><button aria-label="Next rankings" data-page="1">›</button>
+                </div>
+              </div>
+              <div class="small range" aria-live="polite"></div>
+              <div class="list"></div>
+            </aside>
+          </div>
+          <div class="profiles" hidden>
+            <div class="profile">
+              <div class="row">
+                <select aria-label="First jurisdiction" id="compare-0"></select
+                ><button class="jump" data-jump="0">View trend →</button>
+              </div>
+              <div class="profile-value" aria-live="polite"></div>
+            </div>
+            <div class="profile">
+              <div class="row">
+                <select aria-label="Second jurisdiction" id="compare-1"></select
+                ><button class="jump" data-jump="1">View trend →</button>
+              </div>
+              <div class="profile-value" aria-live="polite"></div>
+            </div>
+          </div>
+          <div class="range-controls">
+            <div id="year-range" role="group" aria-label="Year range">
+              <div class="row endpoints">
+                <label class="selector"
+                  >From
+                  <select id="compare-from"></select
+                ></label>
+                <label class="selector"
+                  >To
+                  <select id="compare-to"></select
+                ></label>
+              </div>
+              <div class="periods" role="group" aria-label="Quick ranges">
+                <button type="button" data-span="5" aria-label="Last 5 years">5Y</button>
+                <button type="button" data-span="10" aria-label="Last 10 years">10Y</button>
+                <button type="button" data-span="20" aria-label="Last 20 years">20Y</button>
+                <button type="button" data-span="all">All years</button>
+              </div>
+            </div>
+            <p class="range-note small" role="status" hidden>
+              <span class="range-message"></span>
+              <span class="history history-toggle" hidden>
+                <button
+                  class="unit-help"
+                  type="button"
+                  aria-label="How are the 1987–90 amounts estimated?"
+                  aria-describedby="estimate-help"
+                  aria-controls="estimate-help"
+                  aria-expanded="false"
+                >
+                  i
+                </button>
+                <span class="unit-note" id="estimate-help" role="tooltip" hidden>
+                  For 1987–90, annual credit authority was estimated by multiplying the Census Bureau
+                  population estimate for each state and DC by $1.25 per resident. The Census Bureau
+                  rounded population estimates to thousands. The tracker uses IRS population tables
+                  beginning in 1991.
+                </span>
+              </span>
+            </p>
+          </div>
+          <div class="chartbox">
+            <div class="row apart chart-key" hidden>
+              <div class="micro rangeTitle" aria-live="polite"></div>
+              <div class="small legend"></div>
+            </div>
+            <div class="plot">
+              <div class="drawing"></div>
+              <input aria-label="Selected chart year" class="scrub" type="range" step="1" />
+            </div>
+            <div class="small readout" hidden></div>
+          </div>
+          <div class="records" hidden></div>
+          <dialog id="year-sources" aria-labelledby="sources-title">
+            <div class="row apart">
+              <h2 id="sources-title"></h2>
+              <form method="dialog"><button class="action" autofocus>Close</button></form>
+            </div>
+            <div class="evidence"></div>
+            <div class="source-links"></div>
+            <a href="data-notes.html#authority-sources">Methods and annual checks</a>
+          </dialog>
+          <div class="facts"></div>
+        </section>
+        <footer class="row apart">
+          <div class="row footlinks"></div>
+          <div class="row footlinks">
+            <a href="data/authority.csv" download>All jurisdictions (CSV)</a
+            ><a href="data-notes.html#authority-notes">Methods and coverage</a>
+          </div>
+        </footer>
+      </div>
+      <p id="authority-status" role="status">Loading credit authority data…</p>
+      <noscript
+        ><p>
+          Enable JavaScript to explore the charts or
+          <a href="data/authority.csv">download all jurisdictions (CSV)</a>.
+        </p></noscript
+      >
+    </main>
+    <script src="src/authority-data.js"></script>
+    <script src="src/authority-chart.js"></script>
+    <script src="src/authority.js"></script>
+  </body>
+</html>

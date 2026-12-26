@@ -1,0 +1,1370 @@
+/* ---------------------------------------------------------------------
+ * Reset / base
+ * ------------------------------------------------------------------- */
+
+:root {
+  --ink: #112d4c;
+  --text: #203d59;
+  --label: #425f78;
+  --muted: #50667d;
+  --marine: #12578f;
+  --link: #105b97;
+  --copper: #aa5740;
+  --warning: #803e2d;
+  --wash: #f6f9fc;
+  --hover: #e4eff8;
+  --line: #cbd8e5;
+  --control-border: #748ba2;
+  --panel-shadow: 0 6px 24px rgb(17 45 76 / 16%);
+  --heading: Georgia, "Times New Roman", serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  color: var(--text);
+
+  overflow-x: hidden;
+}
+
+body {
+  font-variant-numeric: tabular-nums;
+  accent-color: var(--marine);
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.16em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--copper);
+  outline-offset: 2px;
+}
+
+::placeholder {
+  color: var(--muted);
+  opacity: 1;
+}
+
+#app {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+
+#app-header {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  padding: 0.6rem 1rem;
+  background: #fff;
+  color: var(--ink);
+  border-bottom: 2px solid var(--ink);
+}
+
+#header-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.25rem 1rem;
+  min-width: 0;
+}
+
+#app-title {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font: 700 1.375rem/1.18 var(--heading);
+  letter-spacing: -0.04em;
+  margin: 0;
+  white-space: nowrap;
+}
+
+#app-title svg {
+  width: 1.5rem;
+  height: 1.625rem;
+}
+
+#tracker-nav {
+  margin-left: auto;
+  padding-left: 0.6rem;
+  font-size: 0.85rem;
+  position: relative;
+  z-index: 1100;
+}
+#tracker-nav button {display: none}
+#tracker-links {display:flex; gap:1.5rem}
+#tracker-links a {
+  text-decoration:none;
+  white-space:nowrap;
+  color:var(--label);
+  font-weight:500;
+  padding:0.7rem 0;
+  margin:-0.7rem 0;
+}
+#tracker-links a:hover {color:var(--marine); text-decoration:underline}
+#tracker-links [aria-current] {
+  color:var(--ink);
+  font-weight:700;
+  box-shadow:inset 0 -3px var(--copper);
+}
+@media (max-width: 930px) {
+  #tracker-nav button {
+    display:flex;
+    align-items:center;
+    gap:.4rem;
+    background:white;
+    color:var(--ink);
+    border:0;
+    font:inherit;
+    font-weight:600;
+    cursor:pointer;
+    padding:.75rem .25rem;
+    margin:-.75rem 0;
+  }
+  #tracker-nav button[aria-expanded="false"] + #tracker-links {display:none}
+  #tracker-links {
+    position:absolute;
+    top:calc(100% + .65rem);
+    right:0;
+    flex-direction:column;
+    background:white;
+    border:1px solid var(--line);
+    border-radius:.35rem;
+    box-shadow:var(--panel-shadow);
+    gap:0;
+    padding:.25rem;
+  }
+  #tracker-links a {padding:.9rem 1rem; margin:0}
+  #tracker-links [aria-current] {box-shadow:inset 3px 0 var(--copper); background:var(--wash)}
+}
+
+#national-total {
+  margin: 0;
+  padding-left: 1rem;
+  border-left: 1px solid var(--line);
+  font-size: 0.85rem;
+  color: var(--label);
+}
+
+/* ---------------------------------------------------------------------
+ * Toolbar and panel buttons
+ * ------------------------------------------------------------------- */
+
+.btn {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 4px;
+  border: 1px solid var(--control-border);
+  background: #fff;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.btn:hover:not(:disabled) {
+  border-color: var(--marine);
+  background: var(--hover);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+#filters-toggle-btn {
+  background-color: #f1f6fc;
+}
+
+#filters-toggle-btn:hover:not(:disabled),
+#filters-toggle-btn[aria-expanded="true"] {
+  background-color: var(--hover);
+}
+
+#csv-export-btn {
+  background-color: var(--marine);
+  border-color: var(--marine);
+  color: white;
+}
+
+#csv-export-btn:hover:not(:disabled) {
+  background-color: var(--ink);
+  border-color: var(--ink);
+}
+
+/* Keep labels at their original widths where the toolbar wraps. */
+.btn svg {
+  display: none;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (min-width: 1280px) {
+  #filter-bar-compact .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.35rem;
+    font-size: 0.8125rem;
+    line-height: 1.125rem;
+    font-weight: 600;
+    padding-inline: 0.65rem;
+  }
+
+  .btn svg {
+    display: block;
+  }
+
+  /* csv-export.js refreshes the button text when the selection changes. */
+  #csv-export-btn::before {
+    content: "";
+    width: 1rem;
+    height: 1rem;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='white' stroke-width='1.7' stroke-linecap='round' stroke-linejoin='round' fill='none'%3E%3Cpath d='M12 2v13m-5-5 5 5 5-5M3 15v6h18v-6'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+}
+
+
+#filter-bar {
+  flex: 0 0 auto;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-bottom: 1px solid var(--line);
+  font-size: 0.85rem;
+}
+
+/* --- Compact bar: always visible, minimal height --- */
+
+#filter-bar-compact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  padding: 0.5rem 1rem;
+}
+
+.toggle-caret {
+  display: inline-block;
+  margin-left: 0.2rem;
+  transition: transform 0.15s ease;
+}
+
+
+#filters-toggle-btn[aria-expanded="true"] .toggle-caret {
+  transform: rotate(180deg);
+}
+
+#csv-download {
+  display: grid;
+  gap: 0.15rem;
+}
+
+#csv-download label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 24px;
+  font-size: 0.8rem;
+  color: var(--label);
+  cursor: pointer;
+}
+
+#csv-map-only {
+  margin: 0;
+  width: 1rem;
+  height: 1rem;
+}
+
+/* --- Column picker (csv-export.js): same anchor + absolutely-positioned
+   dropdown pattern as #place-search-group/#place-suggestions above. --- */
+
+#csv-columns-group {
+  position: relative;
+}
+
+#csv-columns-panel {
+  position: absolute;
+  left: 0;
+  top: 100%;
+  margin-top: 2px;
+  width: 260px;
+  max-height: 320px;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid var(--control-border);
+  border-radius: 4px;
+  box-shadow: var(--panel-shadow);
+  padding: 0.5rem 0.75rem;
+  z-index: 1100; /* same layer as #place-suggestions -- both are dropdowns
+                     off the compact bar and should never sit underneath a
+                     floating overlay panel. */
+}
+
+#csv-columns-panel[hidden] {
+  display: none;
+}
+
+.csv-column-option {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.15rem 0;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--text);
+}
+
+.csv-columns-panel-actions {
+  display: flex;
+  gap: 0.5rem;
+  padding-bottom: 0.4rem;
+  margin-bottom: 0.3rem;
+  border-bottom: 1px solid var(--line);
+}
+
+.csv-columns-panel-actions button {
+  font: inherit;
+  font-size: 0.75rem;
+  padding: 0.1rem 0;
+  border: none;
+  background: transparent;
+  color: var(--link);
+  cursor: pointer;
+  text-decoration: underline;
+}
+
+
+#selection-summary {
+  flex: 1 1 200px;
+  min-width: 0;
+}
+
+.selection-heading, #selection-summary-counts {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15rem 0.75rem;
+}
+
+#selection-summary-place {
+  color: var(--ink);
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+#selection-summary-counts {
+  margin-top: 0.2rem;
+  color: var(--text);
+  column-gap: 1.25rem;
+}
+
+#selection-summary-counts strong {
+  color: var(--ink);
+}
+
+#selection-summary-counts small {
+  display: block;
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+.unit-measure {
+  position: relative;
+}
+
+.unit-value {
+  white-space: nowrap;
+}
+
+.unit-help {
+  position: relative;
+  vertical-align: middle;
+  width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--link);
+  font: bold 13px/16px Georgia, serif;
+  cursor: pointer;
+}
+
+.unit-help::before {
+  content: "";
+  position: absolute;
+  inset: 4px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+}
+
+.unit-help:hover, .unit-help[aria-expanded="true"] {
+  background: var(--hover);
+}
+
+.unit-note {
+  position: absolute;
+  z-index: 1200;
+  top: 100%;
+  left: 0;
+  width: min(19rem, 90vw);
+  padding: 0.75rem 0.9rem;
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--marine);
+  border-radius: 6px;
+  background: #fff;
+  color: var(--text);
+  box-shadow: var(--panel-shadow);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+#unit-method {
+  color: var(--link);
+  white-space: nowrap;
+  font-size: 0.8rem;
+}
+
+#selection-summary-filters {
+  display: block;
+  color: var(--muted);
+  font-size: 0.8rem;
+  margin-top: 0.1rem;
+}
+
+
+#filter-controls {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 0.6rem 1rem;
+  padding: 0 1rem 0.6rem;
+  background: var(--wash);
+}
+
+#filter-controls[hidden] {
+  display: none; /* same UA-stylesheet-precedence fix every other [hidden]
+                     element on this page needs -- see .overlay[hidden]'s
+                     own comment below for the full explanation. */
+}
+
+#filter-bar label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--label);
+  margin-bottom: 0.2rem;
+}
+
+#filter-bar input[type="text"],
+#filter-bar input[type="number"] {
+  font: inherit;
+  font-size: 0.85rem;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--control-border);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--text);
+}
+
+#filter-bar input:disabled,
+#credit-filter-group:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* --- Place search --- */
+
+#place-search-group {
+  position: relative; /* anchors #place-suggestions below */
+  flex: 1 1 240px;
+  min-width: 160px;
+}
+
+/* #filter-bar #place-search-input (two ids) rather than just
+   #place-search-input: the shared `#filter-bar input[type="text"]` rule
+   above is itself more specific than a single ID selector (one id + one
+   attribute + one type, vs. just one id), so a single-id override here
+   would silently lose to it -- this beats it cleanly instead of reaching
+   for !important. */
+#filter-bar #place-search-input {
+  width: 100%;
+  /* Room for #place-clear-btn, which overlaps the input's right edge
+     rather than sitting beside it -- keeping the input+button pair a
+     single fixed-width unit that scales with the group instead of the
+     button stealing horizontal space from an already-narrow group at
+     375px. */
+  padding-right: 1.8rem;
+}
+
+#place-clear-btn {
+  position: absolute;
+  right: 0.3rem;
+  top: 1.55rem; /* below the label, vertically centered on the input */
+  width: 1.4rem;
+  height: 1.4rem;
+  line-height: 1;
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 1rem;
+  cursor: pointer;
+  border-radius: 3px;
+}
+
+#place-clear-btn:hover {
+  background: var(--hover);
+}
+
+#place-suggestions {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 100%;
+  margin: 2px 0 0;
+  padding: 0;
+  list-style: none;
+  max-height: 14rem;
+  overflow-y: auto;
+  background: #fff;
+  border: 1px solid var(--control-border);
+  border-radius: 4px;
+  box-shadow: var(--panel-shadow);
+  z-index: 1100; /* above the floating overlays (900-910) and Leaflet's panes */
+}
+
+.place-suggestion,
+.place-suggestion-empty {
+  padding: 0.4rem 0.6rem;
+  font-size: 0.85rem;
+  cursor: pointer;
+  white-space: normal;
+  overflow-wrap: anywhere; /* long county/state names never force the
+                               dropdown (and thus the page) wider */
+}
+
+.place-suggestion-empty {
+  color: var(--muted);
+  font-style: italic;
+  cursor: default;
+}
+
+.place-suggestion:hover,
+.place-suggestion.active {
+  background: var(--hover);
+}
+
+/* --- Year range --- */
+
+#year-range-group {
+  flex: 0 1 auto;
+  min-width: 0;
+}
+
+#year-min-input,
+#year-max-input {
+  width: 5rem;
+}
+
+.year-range-sep {
+  display: inline-block;
+  margin: 0 0.3rem;
+  color: var(--muted);
+}
+
+/* --- Credit type --- */
+
+#credit-filter-group {
+  flex: 1 1 auto;
+  min-width: 220px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15rem 0.75rem;
+  border: none;
+  padding: 0;
+  margin: 0;
+}
+
+#credit-filter-group legend {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--label);
+  padding: 0;
+  /* A <legend> normally forces a line break before whatever follows it
+     inside a fieldset; floating it out of flow lets the checkbox <label>s
+     wrap freely alongside it instead, which is what keeps this group
+     compact at narrow widths. */
+  float: left;
+  width: 100%;
+  margin-bottom: 0.2rem;
+}
+
+#credit-filter-group label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-size: 0.85rem;
+  font-weight: normal;
+  color: var(--text);
+  white-space: nowrap;
+}
+
+/* Keep reset and close together when the filter controls wrap. */
+.filter-actions {
+  display: flex;
+  gap: 0.5rem;
+  align-self: flex-end;
+  margin-left: auto;
+}
+
+#filters-close-btn {
+  padding: 0;
+  min-width: 34px;
+  font-size: 1.3rem;
+  line-height: 1;
+}
+
+@media (pointer: coarse) {
+  #filters-close-btn {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
+
+
+#fallback-notice {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.5rem 1rem;
+  background: #fff1e9;
+  border-bottom: 1px solid #df9276;
+  color: var(--warning);
+  font-size: 0.85rem;
+}
+
+#fallback-notice[hidden] {
+  display: none; /* same UA-stylesheet-precedence issue map.js's overlays
+                     hit -- see .overlay[hidden]'s own rule below for the
+                     full explanation; applies identically here. */
+}
+
+#fallback-notice-dismiss-btn {
+  flex: 0 0 auto;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0.1rem 0.4rem;
+}
+
+#fallback-notice-dismiss-btn:hover {
+  background: rgba(0, 0, 0, 0.08);
+  border-radius: 3px;
+}
+
+
+#main-content {
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+}
+
+#map-tip {
+  display: flex;
+  align-items: center;
+  flex: none;
+  gap: 9px;
+  padding: 0 10px 0 16px;
+  color: var(--text);
+  background: #eff6fc;
+  border-bottom: 1px solid var(--line);
+  font-size: 13px;
+  line-height: 1.5;
+}
+#map-tip svg {
+  color: var(--copper);
+  flex: none;
+}
+#map-tip span {
+  padding-block: 8px;
+}
+#map-tip strong {
+  color: var(--ink);
+  margin-right: 7px;
+}
+#map-tip button {
+  padding: 0;
+  font: inherit;
+  color: var(--link);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+#map-tip #map-tip-search {
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#map-tip button:disabled {
+  color: var(--muted);
+  cursor: default;
+}
+@media (max-width: 640px) {
+  #map-tip {
+    align-items: flex-start;
+    padding-inline: 10px;
+    gap: 6px;
+    font-size: 12px;
+  }
+  #map-tip svg {
+    margin-top: 8px;
+  }
+}
+
+#map-container {
+  position: relative; /* anchors the absolutely-positioned #map, the
+                          overlays, and the two floating panels below */
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+}
+
+/* ---------------------------------------------------------------------
+ * The Leaflet map itself. Absolutely positioned to fill #map-container
+ * exactly, so it never has to fight #map-container's flex-computed size --
+ * this also makes the overlay divs below trivial (same absolute-fill
+ * treatment, stacked on top by z-index).
+ * ------------------------------------------------------------------- */
+
+#map {
+  position: absolute;
+  inset: 0;
+  background: #f4f9ff;
+}
+
+/* Muting the basemap keeps roads and place names visible beneath the
+ * data. Limit the filter to tiles so markers and shading retain their colors. */
+#map .leaflet-tile-pane {
+  filter: saturate(0.46) brightness(1.11) contrast(0.94) hue-rotate(5deg);
+  opacity: 0.7;
+}
+
+#map .leaflet-control-zoom,
+.lihtc-shade-by-control,
+.lihtc-reset-view-control {
+  font: 600 0.75rem/1.4 system-ui, sans-serif;
+  background: white;
+  color: var(--ink);
+  border: 1px solid var(--control-border);
+  border-radius: 4px;
+  box-shadow: 0 3px 12px rgb(17 45 76 / 14%);
+}
+
+#map .leaflet-control-zoom a {
+  color: var(--ink);
+  border-color: var(--line);
+  font-family: system-ui, sans-serif;
+}
+
+#map .leaflet-control-zoom a.leaflet-disabled {
+  color: var(--muted);
+  background: var(--wash);
+}
+
+.lihtc-shade-by-control {
+  align-items: center;
+  gap: 4px;
+  padding: 4px 6px;
+}
+
+.lihtc-shade-by-control button,
+.lihtc-reset-view-control button {
+  background: white;
+  color: inherit;
+  font: inherit;
+  white-space: nowrap;
+  padding: 0.25rem 0.5rem;
+  border: 1px solid var(--control-border);
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.lihtc-reset-view-control button {
+  display: block;
+  border: none;
+  padding: 0.45rem 0.65rem;
+}
+
+.lihtc-reset-view-control button::before {
+  content: "↺";
+  margin-right: 0.3rem;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.lihtc-shade-by-control button:hover,
+.lihtc-reset-view-control button:hover {
+  background: var(--hover);
+}
+
+.lihtc-shade-by-control button[aria-pressed="true"] {
+  background: var(--marine);
+  border-color: var(--marine);
+  color: white;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
+
+#map .leaflet-control-attribution {
+  background: rgb(255 255 255 / 94%);
+  color: var(--text);
+}
+
+#map .leaflet-control-attribution a {
+  color: var(--link);
+}
+
+#map .leaflet-popup-content {
+  font-family: system-ui, sans-serif;
+  color: var(--text);
+}
+
+
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  background: rgba(255, 255, 255, 0.85);
+  text-align: center;
+  padding: 1rem;
+  z-index: 500; /* above tile/marker panes, below the floating overlay panels */
+}
+
+
+.overlay[hidden] {
+  display: none;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #c9d2e0;
+  border-top-color: var(--marine);
+  border-radius: 50%;
+  animation: spin 0.9s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+#error-overlay p {
+  max-width: 32rem;
+  color: #7a1f1f;
+}
+
+#retry-btn {
+  font: inherit;
+  padding: 0.5rem 1.2rem;
+  border-radius: 4px;
+  border: 1px solid #b02a2a;
+  background: #ac302f;
+  color: #fff;
+  cursor: pointer;
+}
+
+#retry-btn:hover {
+  background: #86241f;
+}
+
+
+#results-list-panel {
+  position: absolute;
+  top: 0.75rem;
+  left: 0.75rem;
+  width: 380px;
+  max-width: calc(100% - 1.5rem);
+  max-height: calc(100% - 1.5rem);
+  overflow-y: auto;
+  overflow-x: hidden;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border: 1px solid var(--control-border);
+  border-radius: 6px;
+  box-shadow: var(--panel-shadow);
+  font-size: 0.85rem;
+
+  z-index: 910;
+}
+
+#results-list-panel[hidden] {
+  display: none; /* same UA-stylesheet-precedence fix as .overlay[hidden]
+                     above. */
+}
+
+.overlay-panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 0.9rem;
+  border-bottom: 1px solid var(--line);
+  background: var(--wash);
+  flex: 0 0 auto;
+}
+
+.overlay-panel-header h2 {
+  color: var(--ink);
+  font: bold 1.125rem/1.25 var(--heading);
+  margin: 0;
+}
+
+.overlay-panel-close-btn {
+  border: none;
+  background: transparent;
+  color: var(--muted);
+  font-size: 1.1rem;
+  line-height: 1;
+  cursor: pointer;
+  border-radius: 3px;
+  padding: 0.1rem 0.4rem;
+}
+
+.overlay-panel-close-btn:hover {
+  background: var(--hover);
+}
+
+#results-list-search-row {
+  flex: 0 0 auto;
+  padding: 0.6rem 0.9rem 0;
+}
+
+#results-list-search-row label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--label);
+  margin-bottom: 0.2rem;
+}
+
+#results-list-search-row input[type="text"] {
+  font: inherit;
+  font-size: 0.85rem;
+  width: 100%;
+  padding: 0.35rem 0.5rem;
+  border: 1px solid var(--control-border);
+  border-radius: 4px;
+  background: #fff;
+  color: var(--text);
+}
+
+#results-list-body {
+  flex: 1 1 auto;
+  padding: 0.6rem 0.9rem 0.75rem;
+}
+
+#results-list-prompt,
+#results-list-empty {
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-style: italic;
+  margin: 0;
+}
+
+#results-list-count {
+  margin: 0 0 0.5rem;
+  color: var(--label);
+  font-weight: 600;
+  font-size: 0.8rem;
+}
+
+#results-list-items {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.results-list-item {
+  padding: 0.5rem 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.results-list-item:last-child {
+  border-bottom: none;
+}
+
+.results-list-item-name {
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.results-list-item-address,
+.results-list-item-meta {
+  color: var(--muted);
+  font-size: 0.8rem;
+  overflow-wrap: anywhere;
+  margin-top: 0.1rem;
+}
+
+#results-list-pagination {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  margin-top: 0.6rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--line);
+}
+
+#results-list-pagination-info {
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+
+.detail-panel {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  width: 300px;
+  max-width: calc(100% - 1.5rem);
+  max-height: calc(100% - 1.5rem);
+  overflow-y: auto;
+  overflow-x: hidden; /* same belt-and-braces as html/body above -- a very
+                          long unbroken tract/address string should wrap
+                          (see .detail-field-value's overflow-wrap below),
+                          not force this card wider than its own box. */
+  background: #fff;
+  border: 1px solid var(--control-border);
+  border-radius: 6px;
+  box-shadow: var(--panel-shadow);
+  padding: 1rem 1.125rem;
+  font-size: 0.85rem;
+  /* Below #place-suggestions (1100), above #results-list-panel (910) --
+     see that rule's own comment for why the two overlay panels have
+     adjacent z-indices in the first place. */
+  z-index: 920;
+}
+
+.detail-panel[hidden] {
+  display: none; /* same UA-stylesheet-precedence fix as .overlay[hidden]
+                     above -- an author rule is required to make [hidden]
+                     actually win over this rule's own `display` behavior. */
+}
+
+#detail-panel-close-btn {
+  position: absolute;
+  top: 0.7rem;
+  right: 0.7rem;
+  width: 1.625rem;
+  height: 1.625rem;
+  line-height: 1;
+  border: none;
+  background: var(--wash);
+  color: var(--ink);
+  font-size: 1.1rem;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+#detail-panel-close-btn:hover {
+  background: var(--hover);
+}
+
+.detail-panel-title {
+  margin: 0 0 0.6rem;
+  padding: 0 1.5rem 0.6rem 0;
+  font: bold 1.1875rem/1.25 var(--heading);
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  border-bottom: 1px solid var(--line);
+  overflow-wrap: anywhere;
+}
+
+/* Label-above-value, same convention #filter-bar's own labels already use
+   (see "#filter-bar label" above) rather than a new layout convention --
+   stacking (not a label/value flex row) is also what keeps a long address
+   or tract name from being squeezed into half the card's width at 375px. */
+.detail-field {
+  margin-top: 0.45rem;
+}
+
+.detail-field-label {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--muted);
+}
+
+.detail-field-value {
+  display: block;
+  color: var(--ink);
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.detail-panel-note {
+  margin-top: 0.6rem;
+  padding-top: 0.5rem;
+  border-top: 1px dashed var(--line);
+  color: var(--warning);
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+
+#credit-line {
+  flex: 0 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.25rem 0.6rem;
+  padding: 0.4rem 1rem;
+  background: var(--wash);
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.75rem;
+}
+
+#credit-line-text {
+  overflow-wrap: anywhere; /* same long-string safety net as
+                               .place-suggestion/.detail-field-value above,
+                               though this line is short and fixed-shape in
+                               practice. */
+}
+
+#credit-line-link {
+  color: var(--link);
+  font-weight: 600;
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+#credit-line-link:hover {
+  color: var(--ink);
+}
+
+
+@media (max-width: 600px) {
+  #app-header {
+    padding-inline: 0.625rem;
+  }
+
+  #header-title-row {
+    column-gap: 0.75rem;
+  }
+
+  #app-title {
+    font-size: 1.125rem;
+    line-height: 1.625rem;
+    gap: 0.25rem;
+  }
+
+  #app-title svg {
+    width: 1.3125rem;
+  }
+
+  #national-total {
+    font-size: 0.8125rem;
+    line-height: 1.25rem;
+    padding-left: 0;
+    border-left: none;
+  }
+
+  #filter-bar-compact {
+    padding: 0.45rem 0.6rem;
+  }
+
+  #selection-summary {
+    order: -1;
+    flex-basis: 100%;
+  }
+
+  #selection-summary-counts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 0.6rem;
+    font-size: 0.78rem;
+  }
+
+  .unit-value {
+    display: block;
+    font-size: 0.95rem;
+  }
+
+  .unit-measure:last-child .unit-note {
+    left: auto;
+    right: 0;
+  }
+
+  #filter-controls {
+    padding: 0 0.6rem 0.5rem;
+  }
+
+  #credit-line {
+    padding: 0.35rem 0.6rem;
+  }
+}
+
+@media (max-width: 360px) {
+  #header-title-row {
+    column-gap: 0.375rem;
+  }
+}
+
+@media (max-width: 400px) {
+  #filters-toggle-btn, #results-list-toggle-btn, #csv-columns-group, #csv-download {
+    flex-grow: 1;
+  }
+
+  #csv-columns-toggle-btn {
+    width: 100%;
+  }
+}
+
+
+#data-notes-page {
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 2.375rem 1.25rem 3rem;
+}
+
+#data-notes-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.4rem 1rem;
+  padding-bottom: 0.6rem;
+  margin-bottom: 1rem;
+  border-bottom: 2px solid var(--link);
+}
+
+#data-notes-header h1 {
+  margin: 0;
+  font: bold 1.6875rem/1.3 var(--heading);
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+#data-notes-back-link {
+  font-size: 0.85rem;
+  color: var(--link);
+  text-decoration: underline;
+  white-space: nowrap;
+}
+
+#data-notes-back-link:hover {
+  color: var(--ink);
+}
+
+#data-notes-content h2 {
+  margin: 1.4rem 0 0.35rem;
+  font: bold 1.1875rem/1.3 var(--heading);
+  color: var(--ink);
+}
+
+#disclaimer h2:first-child {
+  margin-top: 0;
+}
+
+#unit-counts table {
+  width: 100%;
+  margin: 1rem 0;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.92rem;
+}
+
+#unit-counts caption {
+  text-align: left;
+  color: var(--label);
+  margin-bottom: 0.5rem;
+  font-size: 0.85rem;
+}
+
+#unit-counts th, #unit-counts td {
+  padding: 0.75rem;
+  border-bottom: 1px solid var(--line);
+  text-align: right;
+}
+
+#unit-counts thead {
+  background: var(--wash);
+}
+
+#unit-counts th:first-child {
+  text-align: left;
+}
+
+#unit-counts td strong {
+  color: var(--marine);
+}
+
+#unit-counts td code {
+  display: block;
+  color: var(--label);
+  font-size: 0.75rem;
+}
+
+@media (max-width: 440px) {
+  #unit-counts th, #unit-counts td {
+    padding: 0.5rem 0.15rem;
+    font-size: 0.8rem;
+  }
+
+  #unit-counts td code {
+    font-size: 0.67rem;
+  }
+}
+
+#data-notes-content p {
+  margin: 0;
+  color: var(--text);
+  line-height: 1.55;
+  overflow-wrap: anywhere; /* same long-string safety net as this file's
+                               other free-text elements (e.g. the old
+                               #caveat-text) -- the citation sentence in
+                               particular is the longest single line on
+                               this page. */
+}
+
+#data-notes-content p + p {
+  margin-top: 0.85em;
+}
+
+#data-notes-loading,
+#data-notes-error {
+  color: var(--muted);
+  font-style: italic;
+}
+
+@media (max-width: 600px) {
+  #data-notes-page {
+    padding: 1rem 0.75rem 2rem;
+  }
+}

@@ -1,0 +1,13 @@
+name: Data discrepancy
+description: Flag a record or total for review.
+body:
+  - type: markdown
+    attributes:
+      value: Please leave out private contact information and personal details about residents.
+  - type: textarea
+    id: details
+    attributes:
+      label: Record or figure
+      description: Include the property ID or jurisdiction, year, figure and a public source if available.
+    validations:
+      required: true

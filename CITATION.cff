@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use the LIHTC Tracker in research, analysis, or other publications, citation is appreciated."
+type: software
+title: "LIHTC Tracker"
+authors:
+  - family-names: Keightley
+    given-names: Mark P.
+version: "1.0.0-rc.1"
+url: "https://lihtc-tracker.mpk-insights.workers.dev/"
+abstract: "Interactive maps of properties financed by the Low-Income Housing Tax Credit and annual credit authority estimates for states and territories."
+keywords:
+  - LIHTC
+  - housing policy
+  - public finance
+  - geographic analysis

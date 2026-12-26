@@ -1,0 +1,13 @@
+name: Technical problem
+description: Report a feature that does not work as expected.
+body:
+  - type: markdown
+    attributes:
+      value: Please leave out private contact information and personal details about residents.
+  - type: textarea
+    id: details
+    attributes:
+      label: Steps to reproduce
+      description: Include the page, device, browser, filters and what happened.
+    validations:
+      required: true

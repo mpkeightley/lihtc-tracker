@@ -1,0 +1,9 @@
+{
+  "row_count": 55345,
+  "unassigned_count": 1,
+  "unassigned_rate_ceiling": 0.07,
+  "inverted_unit_count": 439,
+  "inverted_unit_rate_ceiling": 0.02,
+  "updated_at": "2026-12-25T18:28:19+00:00",
+  "source": "Written by sanity_gate.py after a passing gate run on 55,345 rows."
+}
