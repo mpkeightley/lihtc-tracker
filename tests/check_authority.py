@@ -304,6 +304,8 @@ def run(page):
     expect(q("#tracker-github span")).to_be_visible()
     q('#tracker-links a[href="data-notes.html"]').click()
     repo = "https://github.com/mpkeightley/lihtc-tracker"
+    expect(q("#disclaimer + #software-version")).to_be_visible()
+    expect(q("#software-version a")).to_have_count(3)
     expect(q("#software-version a[href*='github.com']")).to_have_attribute("href", repo)
     expect(q("#tracker-github")).to_have_attribute("href", repo)
     expect(q("#authority-notes")).to_contain_text("$2 million")

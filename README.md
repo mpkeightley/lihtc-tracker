@@ -48,7 +48,7 @@ If you use the LIHTC Tracker in research, analysis, or other publications, citat
 
 > Keightley, Mark P. (YYYY). *[LIHTC Tracker](https://lihtc-tracker.mpk-insights.workers.dev/)* (Version XX.YY.ZZ).
 
-Replace `YYYY` with the year the version you used was released and `XX.YY.ZZ` with its version number. The version number appears at the bottom of Data Notes.
+Replace `YYYY` with the release year and `XX.YY.ZZ` with the version number. Both appear just below the disclaimer in [Data Notes](https://lihtc-tracker.mpk-insights.workers.dev/data-notes.html#software-version).
 
 No permission is granted for commercial reuse of the original source code. Please contact the author regarding commercial applications.
 
