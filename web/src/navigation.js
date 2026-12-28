@@ -16,7 +16,10 @@
   function href(id, params) {
     const file = id === "map" ? "index.html" : "state-credit-authority.html";
     // Navigation opens the chart. Explicit table links and reloads keep their view.
-    if (id === "authority") params.delete("table");
+    if (id === "authority") {
+      params.delete("table");
+      params.delete("parent"); // Older tabs saved a county or district's state here.
+    }
     return file + (params.size ? "?" + params.toString() : "");
   }
   const title = document.getElementById("app-title");
@@ -62,16 +65,12 @@
     if (id !== "map") return;
     const place = params.get("place") || "";
     const target = read("authority");
-    target.delete("parent");
     const state = place.match(/^state:([A-Z]{2})$/);
-    const local = place.match(/^(?:county|district):([A-Z]{2})[:-]/);
     if (state) {
       target.set("state", state[1]);
       if (target.get("second") === state[1]) target.delete("second");
       target.set("first", state[1]);
       target.delete("view");
-    } else if (local) {
-      target.set("parent", local[1]);
     }
     links.authority.href = href("authority", target);
   }

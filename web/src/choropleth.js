@@ -218,9 +218,8 @@
   // restyle hook and init() builds it exactly once.
   // ---------------------------------------------------------------------
 
-  // Fixed-size markers overlap at low zoom levels, especially in the
-  // Northeast. Show them starting at zoom 4.
-  var STATE_DOTS_MIN_ZOOM = 4;
+  // Below this zoom, shrink the circles with the map to limit overlap.
+  var STATE_DOTS_FULL_SIZE_ZOOM = 4;
 
   var STATE_DOT_MIN_RADIUS = 4; // px -- smallest state/territory by
   // unitTotal (Northern Mariana Islands in the real data) stays visible and
@@ -369,7 +368,7 @@
       var props = feature.properties;
       var center = featureVisualCenter(feature);
       var marker = L.circleMarker(center, {
-        radius: radiusScale(props.unitTotal),
+        fullRadius: radiusScale(props.unitTotal),
         color: STATE_DOT_STYLE.color,
         weight: STATE_DOT_STYLE.weight,
         fillColor: STATE_DOT_STYLE.fillColor,
@@ -675,21 +674,11 @@
   }
 
 
-  /** Keeps the state dots layer's on-screen presence matching
-   * STATE_DOTS_MIN_ZOOM (see that constant's own comment) -- called both on
-   * every zoomend (so a zoom that stays within the "state" tier, e.g. 4 ->
-   * 2, still re-checks the threshold) and on entering/leaving the "state"
-   * tier itself. A no-op add/remove is harmless (Leaflet ignores an
-   * addTo()/removeLayer() that's already a no-op), so this never needs to
-   * track its own "currently shown" flag separately from the map's own
-   * layer membership. */
-  function updateStateDotsVisibility() {
-    var shouldShow = _activeTier === "state" && _map.getZoom() >= STATE_DOTS_MIN_ZOOM;
-    if (shouldShow) {
-      _stateDotsLayer.addTo(_map);
-    } else {
-      _map.removeLayer(_stateDotsLayer);
-    }
+  function resizeStateDots() {
+    var scale = Math.min(1, _map.getZoomScale(_map.getZoom(), STATE_DOTS_FULL_SIZE_ZOOM));
+    _stateDotsLayer.eachLayer(function (marker) {
+      marker.setRadius(Math.max(2, marker.options.fullRadius * scale));
+    });
   }
 
   function deactivateTier(tier) {
@@ -707,8 +696,7 @@
   function activateTier(tier) {
     if (tier === "state") {
       _stateLayer.addTo(_map);
-      updateStateDotsVisibility(); // not an unconditional addTo() -- see
-      // STATE_DOTS_MIN_ZOOM's own comment above.
+      _stateDotsLayer.addTo(_map);
     } else if (tier === "mid") {
       activateMidTier();
     } else if (tier === "points") {
@@ -722,6 +710,8 @@
   }
 
   function transitionToTier(newTier) {
+    // A window resize can change the nationwide zoom without changing tiers.
+    if (newTier === "state") resizeStateDots();
     if (newTier === _activeTier) {
       return;
     }
@@ -733,13 +723,6 @@
 
   function handleZoomEnd() {
     transitionToTier(tierForZoom(_map.getZoom()));
-    // Separate from the tier transition above: a zoom that stays within
-    // the "state" tier (e.g. 4 -> 2) never calls
-    // activateTier() again, since transitionToTier() only acts on an
-    // actual tier CHANGE -- but the dots' own zoom threshold can still be
-    // crossed within that same tier, so it needs its own unconditional
-    // check on every zoomend, not just on tier entry.
-    updateStateDotsVisibility();
   }
 
   /** Keeps the point layer's contents matching the current viewport while

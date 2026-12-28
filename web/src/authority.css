@@ -752,12 +752,6 @@
   color: var(--warning);
   padding-block: 12px;
 }
-#authority .notice button {
-  text-decoration: underline;
-  color: var(--marine);
-  background: transparent;
-  font-weight: 600;
-}
 #authority .rank:focus-visible {
   outline-offset: 0;
 }
