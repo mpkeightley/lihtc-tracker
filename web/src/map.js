@@ -11,8 +11,8 @@
   var COUNTY_CHOROPLETH_URL = "data/choropleth-county.json";
   var DISTRICT_CHOROPLETH_URL = "data/choropleth-district.json";
 
-  var INITIAL_CENTER = [39.8, -98.5];
-  var INITIAL_ZOOM = 4;
+  // Frame the contiguous states without limiting searches or national totals.
+  var US_BOUNDS = [[24.4, -124.8], [49.4, -66.9]];
 
   // ---------------------------------------------------------------------
   // DOM references (grabbed once; this script loads at the end of <body>)
@@ -58,10 +58,9 @@
   // That still matters post-rework: the county/district choropleth layers
   // are ~3,000/~440 polygons respectively, and the point tier's individual
   // circleMarkers benefit the same way the old cluster markers did.
-  var map = L.map("map", { preferCanvas: true }).setView(
-    INITIAL_CENTER,
-    INITIAL_ZOOM
-  );
+  var map = L.map("map", { preferCanvas: true, zoomSnap: 0.1, trackResize: false });
+  var nationwide;
+  resetView();
 
   L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
     attribution:
@@ -333,20 +332,15 @@
   });
 
   // ---------------------------------------------------------------------
-  // Wiring: keep Leaflet's internal size correct across window resizes.
+  // Watch the map itself. Toolbar and footer text can wrap after data loads.
   // ---------------------------------------------------------------------
 
-  // Debounce helper now lives in utils.js (window.LihtcUtils.debounce) --
-  // window resize fires continuously while a user drags a browser window's
-  // edge; calling Leaflet's invalidateSize() on every single event during
-  // that drag is wasted work for something that only needs to happen once
-  // the size settles.
-
   var handleResize = window.LihtcUtils.debounce(function () {
-    map.invalidateSize();
+    if (nationwide) resetView();
+    else map.invalidateSize();
   }, 150);
 
-  window.addEventListener("resize", handleResize);
+  new ResizeObserver(handleResize).observe(map.getContainer());
 
   // ---------------------------------------------------------------------
   // Public API. window.LihtcChoropleth.init() (called above) is the other
@@ -377,8 +371,21 @@
   }
 
 
+  function leaveNationwide() {
+    nationwide = false;
+  }
+
   function resetView() {
-    map.setView(INITIAL_CENTER, INITIAL_ZOOM);
+    // Only refit on resize until the visitor moves the map or selects a place.
+    map.off("movestart", leaveNationwide);
+    nationwide = true;
+    map.invalidateSize();
+    map.fitBounds(US_BOUNDS, {
+      padding: [12, 12],
+      maxZoom: 5.9, // Keep state shading even on large monitors.
+      animate: false,
+    });
+    map.on("movestart", leaveNationwide);
   }
 
 
@@ -388,7 +395,7 @@
 
   function getViewState() {
     var center = map.getCenter();
-    return { lat: center.lat, lng: center.lng, zoom: map.getZoom() };
+    return { lat: center.lat, lng: center.lng, zoom: map.getZoom(), nationwide: nationwide };
   }
 
   function setViewState(lat, lng, zoom) {

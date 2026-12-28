@@ -5,12 +5,12 @@
   if (!window.L || !window.L.Control) return;
 
 
-  var STATE_MAX_ZOOM = 5; // zoom <= this: state tier
+  var MID_ZOOM_MIN = 6;
   var POINT_ZOOM_MIN = 12;
 
-  /** Which tier a given integer zoom level belongs to. */
+  /** Which tier a given zoom level belongs to. */
   function tierForZoom(zoom) {
-    if (zoom <= STATE_MAX_ZOOM) {
+    if (zoom < MID_ZOOM_MIN) {
       return "state";
     }
     if (zoom >= POINT_ZOOM_MIN) {
@@ -219,7 +219,7 @@
   // ---------------------------------------------------------------------
 
   // Fixed-size markers overlap at low zoom levels, especially in the
-  // Northeast. Show them starting at zoom 4, the initial map view.
+  // Northeast. Show them starting at zoom 4.
   var STATE_DOTS_MIN_ZOOM = 4;
 
   var STATE_DOT_MIN_RADIUS = 4; // px -- smallest state/territory by
@@ -734,7 +734,7 @@
   function handleZoomEnd() {
     transitionToTier(tierForZoom(_map.getZoom()));
     // Separate from the tier transition above: a zoom that stays within
-    // the "state" tier (e.g. 4 -> 2, both <= STATE_MAX_ZOOM) never calls
+    // the "state" tier (e.g. 4 -> 2) never calls
     // activateTier() again, since transitionToTier() only acts on an
     // actual tier CHANGE -- but the dots' own zoom threshold can still be
     // crossed within that same tier, so it needs its own unconditional

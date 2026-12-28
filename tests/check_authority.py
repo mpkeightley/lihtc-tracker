@@ -300,8 +300,8 @@ def run(page):
     assert box["x"] >= 0 and box["x"] + box["width"] <= 320
     help_button.tap()
     expect(help_note).to_be_hidden()
-    q("#tracker-nav button").click()
-    expect(q("#tracker-github span")).to_be_visible()
+    expect(q("#tracker-github svg")).to_be_visible()
+    expect(q("#tracker-links [aria-current]")).to_have_text("State Credit Authority")
     q('#tracker-links a[href="data-notes.html"]').click()
     repo = "https://github.com/mpkeightley/lihtc-tracker"
     expect(q("#disclaimer + #software-version")).to_be_visible()
@@ -312,7 +312,6 @@ def run(page):
     expect(q("#authority-notes")).to_contain_text("Estimated credit authority for 1987–90")
     expect(q("#authority-sources")).to_contain_text("Annual checks")
     expect(q("#location-review")).to_contain_text("13 properties")
-    q("#tracker-nav button").click()
     q("#tracker-links a").nth(1).click()
     expect(q("#view-1")).to_have_attribute("aria-selected", "true")
     assert parse_qs(urlsplit(page.url).query)["year"] == ["1991"]
@@ -340,6 +339,36 @@ def run(page):
     page.route("**/data/authority.csv", lambda r: r.fulfill(status=503))
     page.goto(URL)
     expect(q("#authority-status")).to_contain_text("could not be loaded")
+    page.set_viewport_size({"width": 1400, "height": 900})
+    page.goto("https://tracker.invalid/index.html")
+    expect(q("#national-total")).to_contain_text("55,345", timeout=15000)
+    expect(page.locator("#tracker-links a:not(#tracker-github)")).to_have_text(
+        ["Property Map", "State Credit Authority", "Data Notes"]
+    )
+    # Both coasts and the Keys should fit, with the lower 48 filling at
+    # least 90% of one dimension on both desktop and phone.
+    national_fit = """() => {
+        const map = window.__lihtcMapDebug;
+        const nw = map.latLngToContainerPoint([49.38, -124.73]);
+        const se = map.latLngToContainerPoint([24.55, -66.95]);
+        const size = map.getSize();
+        return nw.x >= 0 && nw.y >= 0 && se.x <= size.x && se.y <= size.y &&
+            Math.max((se.x - nw.x) / size.x, (se.y - nw.y) / size.y) >= 0.9 &&
+            window.__lihtcChoroplethDebug.getActiveTier() === "state";
+    }"""
+    page.wait_for_function(national_fit)
+    page.set_viewport_size({"width": 390, "height": 844})
+    page.wait_for_function("() => __lihtcMapDebug.getSize().x === 390")
+    page.wait_for_function(national_fit)
+    page.evaluate("LihtcMap.setViewState(40, -75, 7.3)")
+    page.wait_for_function("() => new URLSearchParams(location.search).get('z') === '7.3'")
+    page.reload()
+    page.wait_for_function("() => Math.abs(LihtcMap.getViewState().zoom - 7.3) < 0.001")
+    page.set_viewport_size({"width": 1400, "height": 900})
+    page.wait_for_function("() => __lihtcMapDebug.getSize().x === 1400")
+    assert abs(page.evaluate("LihtcMap.getViewState().zoom") - 7.3) < 0.001
+    page.get_by_role("button", name="Reset map to the nationwide view").click()
+    page.wait_for_function(national_fit)
     assert not errors, errors
     print("Authority page checks passed")
 
