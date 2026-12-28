@@ -141,7 +141,6 @@
       });
       if (comparison) query.set("view", "compare");
       if (showTable) query.set("table", "1");
-      if (parentCode) query.set("parent", parentCode);
       if (location.search !== "?" + query)
         history.replaceState(null, "", "?" + query + location.hash);
       window.LihtcNavigation.remember("authority", query);
@@ -152,25 +151,12 @@
         if (selectors[1].value === code) selectors[1].value = selectors[0].value;
         selectors[0].value = code;
       }
-      parentCode = "";
       notice.hidden = true;
       page = -1;
       render();
     }
     const notice = q("#place-notice");
-    let parentCode = valid("parent", codes, "");
-    if (parentCode) {
-      notice.textContent = "Credit authority is available by state or territory. ";
-      const offer = document.createElement("button");
-      offer.textContent = "View " + name(parentCode) + " authority";
-      offer.onclick = () => {
-        comparison = false;
-        chooseTrend(parentCode);
-        trend.focus();
-      };
-      notice.append(offer);
-      notice.hidden = false;
-    } else if (
+    if (
       ["state", "first", "second", "year", "from", "to", "trendFrom", "trendTo"].some(
         (key) =>
           params.has(key) &&

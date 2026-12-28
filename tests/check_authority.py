@@ -333,14 +333,25 @@ def run(page):
     expect(place).to_have_value("US")
     expect(start).to_have_value("1987")
     expect(q("#reconstruction")).to_have_count(0)
-    page.goto(URL + "?parent=TX")
-    q("#place-notice button").click()
-    expect(place).to_have_value("TX")
+    page.goto(URL + "?parent=AZ")
+    expect(place).to_have_value("ALL")
+    expect(q("#place-notice")).to_be_hidden()
+    assert "parent" not in parse_qs(urlsplit(page.url).query)
+    place.select_option("TX")
     page.route("**/data/authority.csv", lambda r: r.fulfill(status=503))
     page.goto(URL)
     expect(q("#authority-status")).to_contain_text("could not be loaded")
     page.set_viewport_size({"width": 1400, "height": 900})
-    page.goto("https://tracker.invalid/index.html")
+    map_url = "https://tracker.invalid/index.html"
+    page.goto(map_url + "?place=district:AZ-01")
+    expect(q("#selection-property-count")).to_have_text("23 properties", timeout=15000)
+    authority_link = q("#tracker-links a").nth(1)
+    target = parse_qs(urlsplit(authority_link.get_attribute("href")).query)
+    assert "parent" not in target and target["state"] == ["TX"]
+    page.evaluate("LihtcFilters.selectPlace('state:AZ')")
+    assert parse_qs(urlsplit(authority_link.get_attribute("href")).query)["state"] == ["AZ"]
+    page.set_viewport_size({"width": 1280, "height": 560})
+    page.goto(map_url)
     expect(q("#national-total")).to_contain_text("55,345", timeout=15000)
     expect(page.locator("#tracker-links a:not(#tracker-github)")).to_have_text(
         ["Property Map", "State Credit Authority", "Data Notes"]
@@ -356,12 +367,29 @@ def run(page):
             Math.max((se.x - nw.x) / size.x, (se.y - nw.y) / size.y) >= 0.9 &&
             window.__lihtcChoroplethDebug.getActiveTier() === "state";
     }"""
+    # Short laptop windows and phones fit the country below zoom 4.
+    # Keep all state bubbles on the map, scaled down to limit overlap.
+    def bubble_radii():
+        return page.evaluate("""() => {
+            const radii = [];
+            __lihtcMapDebug.eachLayer(layer => {
+                if (layer instanceof L.CircleMarker) radii.push(layer.getRadius());
+            });
+            return radii;
+        }""")
+
     page.wait_for_function(national_fit)
+    assert page.evaluate("LihtcMap.getViewState().zoom") < 4
+    laptop = bubble_radii()
+    assert len(laptop) == 56 and 0 < min(laptop) < max(laptop) < 24
     page.set_viewport_size({"width": 390, "height": 844})
     page.wait_for_function("() => __lihtcMapDebug.getSize().x === 390")
     page.wait_for_function(national_fit)
+    phone = bubble_radii()
+    assert len(phone) == len(laptop) and 0 < min(phone) < max(phone) < max(laptop)
     page.evaluate("LihtcMap.setViewState(40, -75, 7.3)")
     page.wait_for_function("() => new URLSearchParams(location.search).get('z') === '7.3'")
+    assert not bubble_radii()
     page.reload()
     page.wait_for_function("() => Math.abs(LihtcMap.getViewState().zoom - 7.3) < 0.001")
     page.set_viewport_size({"width": 1400, "height": 900})
@@ -369,6 +397,8 @@ def run(page):
     assert abs(page.evaluate("LihtcMap.getViewState().zoom") - 7.3) < 0.001
     page.get_by_role("button", name="Reset map to the nationwide view").click()
     page.wait_for_function(national_fit)
+    desktop = bubble_radii()
+    assert len(desktop) == len(laptop) and max(desktop) == 24
     assert not errors, errors
     print("Authority page checks passed")
 
