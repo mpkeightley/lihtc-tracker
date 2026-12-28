@@ -350,7 +350,6 @@ def run(page):
     assert "parent" not in target and target["state"] == ["TX"]
     page.evaluate("LihtcFilters.selectPlace('state:AZ')")
     assert parse_qs(urlsplit(authority_link.get_attribute("href")).query)["state"] == ["AZ"]
-    page.set_viewport_size({"width": 1280, "height": 560})
     page.goto(map_url)
     expect(q("#national-total")).to_contain_text("55,345", timeout=15000)
     expect(page.locator("#tracker-links a:not(#tracker-github)")).to_have_text(
@@ -358,13 +357,13 @@ def run(page):
     )
     # Both coasts and the Keys should fit, with the lower 48 filling at
     # least 90% of one dimension on both desktop and phone.
-    national_fit = """() => {
+    national_fit = """(padding = 0) => {
         const map = window.__lihtcMapDebug;
         const nw = map.latLngToContainerPoint([49.38, -124.73]);
         const se = map.latLngToContainerPoint([24.55, -66.95]);
         const size = map.getSize();
         return nw.x >= 0 && nw.y >= 0 && se.x <= size.x && se.y <= size.y &&
-            Math.max((se.x - nw.x) / size.x, (se.y - nw.y) / size.y) >= 0.9 &&
+            Math.max((se.x - nw.x) / (size.x - padding), (se.y - nw.y) / (size.y - padding)) >= 0.9 &&
             window.__lihtcChoroplethDebug.getActiveTier() === "state";
     }"""
     # Short laptop windows and phones fit the country below zoom 4.
@@ -379,6 +378,11 @@ def run(page):
         }""")
 
     page.wait_for_function(national_fit)
+    # On a short window, measure the available space inside the map's
+    # 12-pixel margins. Toolbar height varies with the system fonts.
+    page.set_viewport_size({"width": 1280, "height": 540})
+    page.wait_for_function("() => __lihtcMapDebug.getSize().x === 1280")
+    page.wait_for_function(national_fit, arg=24)
     assert page.evaluate("LihtcMap.getViewState().zoom") < 4
     laptop = bubble_radii()
     assert len(laptop) == 56 and 0 < min(laptop) < max(laptop) < 24
