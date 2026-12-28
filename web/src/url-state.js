@@ -42,7 +42,7 @@
     var rawZoom = params.get(PARAM_ZOOM);
     var lat = rawLat != null ? parseFloat(rawLat) : NaN;
     var lng = rawLng != null ? parseFloat(rawLng) : NaN;
-    var zoom = rawZoom != null ? parseInt(rawZoom, 10) : NaN;
+    var zoom = rawZoom != null ? parseFloat(rawZoom) : NaN;
     var viewport =
       !isNaN(lat) && !isNaN(lng) && !isNaN(zoom)
         ? { lat: lat, lng: lng, zoom: zoom }
@@ -86,15 +86,16 @@
     if (state.credits && state.credits.length > 0) {
       params.set(PARAM_CREDIT, state.credits.join(","));
     }
+    // A shared nationwide link should fit the recipient's screen.
     if (
-      state.viewport &&
+      state.viewport && !state.viewport.nationwide &&
       typeof state.viewport.lat === "number" &&
       typeof state.viewport.lng === "number" &&
       typeof state.viewport.zoom === "number"
     ) {
       params.set(PARAM_LAT, state.viewport.lat.toFixed(4));
       params.set(PARAM_LNG, state.viewport.lng.toFixed(4));
-      params.set(PARAM_ZOOM, String(Math.round(state.viewport.zoom)));
+      params.set(PARAM_ZOOM, String(Number(state.viewport.zoom.toFixed(1))));
     }
     if (state.shadeBy) {
       params.set(PARAM_SHADE_BY, state.shadeBy);
