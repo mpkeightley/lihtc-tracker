@@ -171,6 +171,6 @@ Images displayed in the project overview.
 | File | Role | Purpose |
 | --- | --- | --- |
 | [`title.svg`](../docs/assets/title.svg) | Graphic | Tracker title and housing mark. |
-| [`workflows.svg`](../docs/assets/workflows.svg) | Diagram | Shows how the map and authority datasets are prepared. |
+| [`workflows.svg`](../docs/assets/workflows.svg) | Diagram | Shows how the Property Map, State Credit Authority and QCT & DDA Explorer use their data sources. |
 | [`property-map.png`](../docs/assets/property-map.png) | Screenshot | National view of the property map. |
 | [`authority.png`](../docs/assets/authority.png) | Screenshot | National series in Trend Explorer. |
