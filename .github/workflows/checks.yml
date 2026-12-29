@@ -29,6 +29,7 @@ jobs:
       - name: Test the website and downloads
         run: |
           python tests/check_authority.py
+          python tests/check_area_preview.py
           python tests/check_unit_notes.py
           python tests/check_csv_export.py
           python tests/check_csv_filenames.py

@@ -1,0 +1,19 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'nonce-localBootstrap' https://geocoding.geo.census.gov; base-uri 'none'">
+<title>Census address lookup</title>
+<script nonce="localBootstrap">
+  // Single-use frame with an opaque origin. Keep the Census JSONP response
+  // isolated from the tracker, its location and its browser storage.
+  window.censusResult = data => parent.postMessage(data?.result?.addressMatches ?? null, "*");
+  window.addEventListener("message", event => {
+    if (event.source !== parent || typeof event.data !== "string") return;
+    const url = new URL("https://geocoding.geo.census.gov/geocoder/locations/onelineaddress");
+    url.search = new URLSearchParams({address:event.data,benchmark:"Public_AR_Current",format:"jsonp",callback:"censusResult"});
+    const script=document.createElement("script");
+    script.src=url;
+    script.onerror=()=>parent.postMessage(null,"*");
+    document.head.append(script);
+  }, {once:true});
+</script>

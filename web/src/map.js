@@ -22,7 +22,6 @@
   var errorOverlay = document.getElementById("error-overlay");
   var errorMessageEl = document.getElementById("error-message");
   var retryBtn = document.getElementById("retry-btn");
-  var nationalTotalEl = document.getElementById("national-total");
 
 
   function showLoading() {
@@ -34,7 +33,7 @@
     loadingOverlay.hidden = true;
     errorOverlay.hidden = false;
     errorMessageEl.textContent = message;
-    nationalTotalEl.textContent = "Unable to load property data.";
+    document.getElementById("selection-property-count").textContent = "Unavailable";
   }
 
   function hideOverlays() {
@@ -44,7 +43,6 @@
 
   if (!window.L || !window.L.map || !document.getElementById("leaflet-css").sheet) {
     showError("The map could not load. Check your connection and try again.");
-    document.getElementById("selection-property-count").textContent = "Unavailable";
     retryBtn.addEventListener("click", function () { window.location.reload(); });
     return;
   }
@@ -140,9 +138,6 @@
               "loaded count."
           );
         }
-
-        nationalTotalEl.textContent =
-          properties.length.toLocaleString() + " LIHTC properties nationwide";
 
         allProperties = properties;
         hideOverlays();

@@ -78,8 +78,12 @@
     frag.appendChild(
       paragraphWithLinks([
         "No warranty is provided regarding the accuracy of the data " +
-          "presented. Users should verify any results or conclusions " +
-          "with the original ",
+        "presented. Verify area designations against ",
+        {
+          text: "HUD’s annual QCT and DDA lists",
+          href: "https://www.huduser.gov/portal/datasets/qct.html",
+        },
+        " and property records against the ",
         {
           text: "HUD LIHTC Property Database",
           href: "https://www.huduser.gov/portal/datasets/lihtc/property.html",
@@ -123,11 +127,9 @@
     contentEl.appendChild(
       section(
         "Congressional district boundaries",
-        "Congressional districts shown reflect CURRENT district " +
-          "boundaries (" +
+        "The maps use boundaries for the " +
           boundaryVintage +
-          "), not necessarily the district that was in effect when a " +
-          "property was placed in service."
+          ". District lines may have changed since a property was placed in service."
       )
     );
 
