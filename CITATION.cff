@@ -5,11 +5,11 @@ title: "LIHTC Tracker"
 authors:
   - family-names: Keightley
     given-names: Mark P.
-version: "1.0.0"
-date-released: 2026-12-26
+version: "1.1.0"
+date-released: 2026-12-29
 repository-code: "https://github.com/mpkeightley/lihtc-tracker"
 url: "https://lihtc-tracker.mpk-insights.workers.dev/"
-abstract: "Interactive maps of properties financed by the Low-Income Housing Tax Credit and annual credit authority estimates for states and territories."
+abstract: "Interactive maps of Low-Income Housing Tax Credit properties and HUD area designations, plus annual credit authority estimates for states and territories."
 keywords:
   - LIHTC
   - housing policy
