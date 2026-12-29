@@ -11,26 +11,22 @@
        styles.css intentionally overrides a couple of Leaflet's defaults
        (e.g. the shade-by control's popup/box chrome). -->
   <link rel="stylesheet" id="leaflet-css" href="vendor/leaflet-1.9.4/leaflet.css" />
-  <link rel="stylesheet" href="src/styles.css" />
+  <link rel="stylesheet" href="src/styles.css?v=425dd40" />
 </head>
 <body>
 
   <div id="app">
     <header id="app-header">
-      <div id="header-title-row">
-        <h1 id="app-title">
+      <h1 id="app-title">
           <svg viewBox="0 0 26 27" width="26" height="27" aria-hidden="true">
             <path fill="var(--marine)" d="M1 11 13 2l12 9v3L13 6 1 14zm1 5 4-3v12H2zm8-5 4-3v17h-4zm8 1 5 3v10h-5z"/>
             <circle fill="var(--copper)" cx="22" cy="4" r="3"/>
           </svg>
           LIHTC Tracker
-        </h1>
-
-        <p id="national-total" aria-live="polite">Loading property data&hellip;</p>
-      </div>
+      </h1>
       <nav id="tracker-nav" data-page="map" aria-label="Tracker pages"></nav>
     </header>
-    <script src="src/navigation.js"></script>
+    <script src="src/navigation.js?v=areas-tabs"></script>
 
 
     <div id="filter-bar">
@@ -233,13 +229,15 @@
   <script src="vendor/leaflet-1.9.4/leaflet.js"></script>
   <script src="vendor/chroma-js-2.4.2/chroma.min.js"></script>
   <script src="src/utils.js"></script>
-  <script src="src/choropleth.js"></script>
-  <script src="src/url-state.js"></script>
-  <script src="src/results-list.js"></script>
+  <!-- Keep the restored map scripts together. Earlier previews cached these
+       paths with dependencies on the retired property-matching code. -->
+  <script src="src/choropleth.js?v=425dd40"></script>
+  <script src="src/url-state.js?v=425dd40"></script>
+  <script src="src/results-list.js?v=425dd40"></script>
   <script src="src/csv-export.js"></script>
-  <script src="src/detail-panel.js"></script>
-  <script src="src/map.js"></script>
-  <script src="src/filters.js"></script>
+  <script src="src/detail-panel.js?v=425dd40"></script>
+  <script src="src/map.js?v=425dd40-summary"></script>
+  <script src="src/filters.js?v=425dd40"></script>
   <script src="src/credit-line.js"></script>
 </body>
 </html>

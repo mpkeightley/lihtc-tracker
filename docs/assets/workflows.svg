@@ -1,39 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 406" font-family="Arial, sans-serif" role="img" aria-label="How property and credit authority data reach the tracker">
-<rect width="920" height="406" rx="12" fill="#f4f8fc"/><g text-anchor="middle" transform="translate(235 0)">
-<text y="35" font-size="16" letter-spacing="2" fill="#12609b" font-weight="bold">PROPERTY MAP</text>
-<path d="M0 65V355" stroke="#12609b" stroke-width="3"/>
-<g transform="translate(0 53)">
-<rect x="-209" width="418" height="74" rx="7" fill="white" stroke="#cad8e2"/>
-<text y="30" font-weight="bold" fill="#103450" font-size="21">HUD and Census Bureau</text>
-<text y="55" fill="#364f68" font-size="17">Property records and boundaries</text>
-<path d="M-6 85L0 92L6 85" stroke="#12609b" stroke-width="3" fill="none"/></g>
-<g transform="translate(0 147)">
-<rect x="-209" width="418" height="74" rx="7" fill="white" stroke="#cad8e2"/>
-<text y="30" font-weight="bold" fill="#103450" font-size="21">Locate properties</text>
-<text y="55" fill="#364f68" font-size="17">Check coordinates and assign districts</text>
-<path d="M-6 85L0 92L6 85" stroke="#12609b" stroke-width="3" fill="none"/></g>
-<g transform="translate(0 241)">
-<rect x="-209" width="418" height="74" rx="7" fill="white" stroke="#cad8e2"/>
-<text y="30" font-weight="bold" fill="#103450" font-size="21">Verify totals</text>
-<text y="55" fill="#364f68" font-size="17">Compare property and unit counts</text>
-<path d="M-6 85L0 92L6 85" stroke="#12609b" stroke-width="3" fill="none"/></g></g><g text-anchor="middle" transform="translate(685 0)">
-<text y="35" font-size="16" letter-spacing="2" fill="#b75334" font-weight="bold">STATE CREDIT AUTHORITY</text>
-<path d="M0 65V355" stroke="#b75334" stroke-width="3"/>
-<g transform="translate(0 53)">
-<rect x="-209" width="418" height="74" rx="7" fill="white" stroke="#cad8e2"/>
-<text y="30" font-weight="bold" fill="#103450" font-size="21">IRS and Census Bureau</text>
-<text y="55" fill="#364f68" font-size="17">Population, annual rates and minimums</text>
-<path d="M-6 85L0 92L6 85" stroke="#b75334" stroke-width="3" fill="none"/></g>
-<g transform="translate(0 147)">
-<rect x="-209" width="418" height="74" rx="7" fill="white" stroke="#cad8e2"/>
-<text y="30" font-weight="bold" fill="#103450" font-size="21">Calculate authority</text>
-<text y="55" fill="#364f68" font-size="17">Apply each year’s federal formula</text>
-<path d="M-6 85L0 92L6 85" stroke="#b75334" stroke-width="3" fill="none"/></g>
-<g transform="translate(0 241)">
-<rect x="-209" width="418" height="74" rx="7" fill="white" stroke="#cad8e2"/>
-<text y="30" font-weight="bold" fill="#103450" font-size="21">Check annual figures</text>
-<text y="55" fill="#364f68" font-size="17">Track National Pool receipts separately</text>
-<path d="M-6 85L0 92L6 85" stroke="#b75334" stroke-width="3" fill="none"/></g></g>
-<rect x="26" y="335" width="868" height="52" rx="7" fill="#103450"/>
-<text x="460" y="368" font-size="20" text-anchor="middle" fill="white">LIHTC Tracker   ·   Interactive map, charts, tables and downloads</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 406" width="920" height="406" font-family="Arial, sans-serif" text-anchor="middle" role="img" aria-labelledby="title description">
+  <title id="title">How the LIHTC Tracker works</title>
+  <desc id="description">Property records, credit authority figures and HUD area boundaries follow separate paths. The Explorer does not assign designations to properties.</desc>
+  <rect width="920" height="406" rx="12" fill="#f4f8fc"/>
+  <g transform="translate(162 0)">
+    <text y="35" font-size="15" letter-spacing="1" font-weight="bold" fill="#12609b">PROPERTY MAP</text>
+    <path d="M0 65V355" stroke="#12609b" stroke-width="3"/>
+    <g transform="translate(0 53)">
+      <rect x="-140" width="280" height="74" rx="7" fill="white" stroke="#cad8e2"/>
+      <text y="30" font-weight="bold" fill="#103450" font-size="19">HUD and Census Bureau</text>
+      <text y="55" fill="#364f68" font-size="15">Property records and boundaries</text>
+      <path d="M-6 85L0 92L6 85" stroke="#12609b" stroke-width="3" fill="none"/>
+    </g>
+    <g transform="translate(0 147)">
+      <rect x="-140" width="280" height="74" rx="7" fill="white" stroke="#cad8e2"/>
+      <text y="30" font-weight="bold" fill="#103450" font-size="19">Locate properties</text>
+      <text y="55" fill="#364f68" font-size="15">Check coordinates and districts</text>
+      <path d="M-6 85L0 92L6 85" stroke="#12609b" stroke-width="3" fill="none"/>
+    </g>
+    <g transform="translate(0 241)">
+      <rect x="-140" width="280" height="74" rx="7" fill="white" stroke="#cad8e2"/>
+      <text y="30" font-weight="bold" fill="#103450" font-size="19">Verify totals</text>
+      <text y="55" fill="#364f68" font-size="15">Compare property and unit counts</text>
+      <path d="M-6 85L0 92L6 85" stroke="#12609b" stroke-width="3" fill="none"/>
+    </g>
+  </g>
+  <g transform="translate(460 0)">
+    <text y="35" font-size="15" letter-spacing="1" font-weight="bold" fill="#a9472c">STATE CREDIT AUTHORITY</text>
+    <path d="M0 65V355" stroke="#a9472c" stroke-width="3"/>
+    <g transform="translate(0 53)">
+      <rect x="-140" width="280" height="74" rx="7" fill="white" stroke="#cad8e2"/>
+      <text y="30" font-weight="bold" fill="#103450" font-size="19">IRS and Census Bureau</text>
+      <text y="55" fill="#364f68" font-size="15">Population, rates and minimums</text>
+      <path d="M-6 85L0 92L6 85" stroke="#a9472c" stroke-width="3" fill="none"/>
+    </g>
+    <g transform="translate(0 147)">
+      <rect x="-140" width="280" height="74" rx="7" fill="white" stroke="#cad8e2"/>
+      <text y="30" font-weight="bold" fill="#103450" font-size="19">Calculate authority</text>
+      <text y="55" fill="#364f68" font-size="15">Apply the annual federal formula</text>
+      <path d="M-6 85L0 92L6 85" stroke="#a9472c" stroke-width="3" fill="none"/>
+    </g>
+    <g transform="translate(0 241)">
+      <rect x="-140" width="280" height="74" rx="7" fill="white" stroke="#cad8e2"/>
+      <text y="30" font-weight="bold" fill="#103450" font-size="19">Check annual figures</text>
+      <text y="55" fill="#364f68" font-size="15">Track National Pool funds separately</text>
+      <path d="M-6 85L0 92L6 85" stroke="#a9472c" stroke-width="3" fill="none"/>
+    </g>
+  </g>
+  <g transform="translate(758 0)">
+    <text y="35" font-size="15" letter-spacing="1" font-weight="bold" fill="#00756f">QCT &amp; DDA EXPLORER</text>
+    <path d="M0 65V355" stroke="#00756f" stroke-width="3"/>
+    <g transform="translate(0 53)">
+      <rect x="-140" width="280" height="74" rx="7" fill="white" stroke="#cad8e2"/>
+      <text y="30" font-weight="bold" fill="#103450" font-size="19">HUD boundary files</text>
+      <text y="55" fill="#364f68" font-size="15">QCT and DDA map layers</text>
+      <path d="M-6 85L0 92L6 85" stroke="#00756f" stroke-width="3" fill="none"/>
+    </g>
+    <g transform="translate(0 147)">
+      <rect x="-140" width="280" height="74" rx="7" fill="white" stroke="#cad8e2"/>
+      <text y="30" font-weight="bold" fill="#103450" font-size="19">Display designated areas</text>
+      <text y="55" fill="#364f68" font-size="15">Draw HUD’s published boundaries</text>
+      <path d="M-6 85L0 92L6 85" stroke="#00756f" stroke-width="3" fill="none"/>
+    </g>
+    <g transform="translate(0 241)">
+      <rect x="-140" width="280" height="74" rx="7" fill="white" stroke="#cad8e2"/>
+      <text y="30" font-weight="bold" fill="#103450" font-size="19">Explore the map</text>
+      <text y="55" fill="#364f68" font-size="15">Select an area to see its HUD record</text>
+      <path d="M-6 85L0 92L6 85" stroke="#00756f" stroke-width="3" fill="none"/>
+    </g>
+  </g>
+  <rect x="22" y="335" width="876" height="52" rx="7" fill="#103450"/>
+  <text x="460" y="368" font-size="20" fill="white">LIHTC Tracker   ·   Interactive maps, charts, tables and downloads</text>
 </svg>

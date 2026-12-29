@@ -14,6 +14,7 @@
     }
   }
   function href(id, params) {
+    if (id === "areas") return "areas-2027.html";
     const file = id === "map" ? "index.html" : "state-credit-authority.html";
     // Navigation opens the chart. Explicit table links and reloads keep their view.
     if (id === "authority") {
@@ -35,6 +36,7 @@
   for (const [id, label] of Object.entries({
     map: "Property Map",
     authority: "State Credit Authority",
+    areas: "QCT & DDA Explorer",
     notes: "Data Notes",
   })) {
     const link = document.createElement("a");

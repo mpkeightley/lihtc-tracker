@@ -5,14 +5,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Disclaimers and Data Notes - LIHTC Tracker</title>
-  <link rel="stylesheet" href="src/styles.css" />
+  <link rel="stylesheet" href="src/styles.css?v=425dd40" />
 </head>
 <body>
   <header id="app-header">
     <div id="app-title">LIHTC Tracker</div>
     <nav id="tracker-nav" data-page="notes" aria-label="Tracker pages"></nav>
   </header>
-  <script defer src="src/navigation.js"></script>
+  <script defer src="src/navigation.js?v=areas-tabs"></script>
   <div id="data-notes-page">
     <header id="data-notes-header">
       <h1>Disclaimers and Data Notes</h1>
@@ -115,6 +115,48 @@
           uses the displayed pin, including state centers. It skips records without pins.
           The download button shows how many properties the file will contain.
         </p>
+      </section>
+      <section id="area-explorer" aria-labelledby="area-explorer-heading">
+        <h2 id="area-explorer-heading">2027 QCT &amp; DDA Explorer</h2>
+        <p>The <a href="areas-2027.html">Explorer</a> shows the areas HUD designated for 2027.
+          <strong>It does not map individual LIHTC properties.</strong> Use the
+          <a href="index.html">Property map</a> to look up a project. Shading alone cannot
+          tell you whether a project received an increase in eligible basis or why.</p>
+        <p><strong>What the colors mean.</strong> Purple marks Qualified Census Tracts (QCTs).
+          Teal marks metropolitan Difficult Development Areas (DDAs), which can cover all or
+          part of a Census ZIP area. Orange marks nonmetropolitan DDAs. Select a shaded area
+          to see its name and identifier. Use the layer controls to show or hide each color.</p>
+        <p><strong>Where the boundaries come from.</strong> The Explorer draws the boundaries in
+          HUD’s <a href="https://catalog.data.gov/dataset/qualified-census-tracts-2026">2027 QCT file</a>
+          and <a href="https://catalog.data.gov/dataset/difficult-development-areas-2026">2027 DDA file</a>.
+          Both catalog links contain “2026,” but the dataset titles say 2027.
+          You can download the <a href="data/hud-2027/qct.geojson" download>QCT boundaries</a>
+          and <a href="data/hud-2027/dda.geojson" download>DDA boundaries</a> used here in GeoJSON format.</p>
+        <p><strong>Where colors overlap.</strong> HUD’s files can draw a DDA around a QCT.
+          Under <a href="https://www.govinfo.gov/content/pkg/FR-2026-10-06/pdf/2026-20390.pdf#page=3">HUD’s 2027 notice</a>,
+          the QCT is excluded from the DDA. Hiding the purple layer reveals the underlying
+          DDA outline but does not change that rule.</p>
+        <p><strong>What a search does.</strong> A county or congressional district search adds a
+          dashed outline and leaves HUD’s shading visible on both sides. These simplified
+          <a href="https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html">Census boundaries</a>
+          are from 2025. Districts reflect the 119th Congress. A ZIP search zooms to a
+          <a href="https://www.census.gov/programs-surveys/geography/guidance/geo-areas/zctas.html">2020 Census ZIP area</a>
+          or an approximate location. <a href="https://www.geonames.org/">GeoNames</a>
+          supplies place names and supplemental locations. A ZIP code alone cannot establish
+          an address’s designation.</p>
+        <p><strong>Why address results can differ.</strong> When you submit a street address,
+          the <a href="https://geocoding.geo.census.gov/geocoder/Geocoding_Services_API.html">Census Bureau</a>
+          estimates its location. The Explorer checks that pin against all three layers,
+          even those you hid. A pin can land across a boundary from the building.
+          Check the matched street and compare the pin with
+          <a href="https://www.huduser.gov/portal/sadda/sadda_qct.html">HUD’s interactive map</a>
+          for the same year. If Census cannot locate the address, the search tells you
+          nothing about its designation.</p>
+        <p><strong>Known gap in Maine.</strong> <a href="https://www.huduser.gov/portal/Datasets/qct/DDA2027M.PDF#page=5">HUD’s 2027 metropolitan DDA list</a>
+          includes the Penobscot County portion of ZIP area 04429. HUD’s map file omits it.
+          The Explorer flags the gap when you search for 04429 and leaves the missing
+          boundary undrawn. Check <a href="https://www.huduser.gov/portal/datasets/qct.html#year2027">HUD’s published lists</a>
+          when a designation is unclear.</p>
       </section>
       <section id="location-review">
         <h2>Why some locations differ from HUD</h2>

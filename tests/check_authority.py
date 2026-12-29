@@ -351,10 +351,23 @@ def run(page):
     page.evaluate("LihtcFilters.selectPlace('state:AZ')")
     assert parse_qs(urlsplit(authority_link.get_attribute("href")).query)["state"] == ["AZ"]
     page.goto(map_url)
-    expect(q("#national-total")).to_contain_text("55,345", timeout=15000)
+    expect(q("#selection-property-count")).to_have_text("55,345 properties", timeout=15000)
+    expect(q("#app-header")).not_to_contain_text("55,345")
     expect(page.locator("#tracker-links a:not(#tracker-github)")).to_have_text(
-        ["Property Map", "State Credit Authority", "Data Notes"]
+        ["Property Map", "State Credit Authority", "QCT & DDA Explorer", "Data Notes"]
     )
+    # The standalone Explorer must never add a property comparison to the map.
+    # Unversioned URLs may still return the retired experimental preview.
+    for script in ("choropleth", "url-state", "results-list", "detail-panel", "map", "filters"):
+        assert any("/src/" + script + ".js?v=" in url for url in requests), script
+        assert not any(url.endswith("/src/" + script + ".js") for url in requests), script
+    page.evaluate("LihtcDetailPanel.show({name:'Map check', id:'AZA20240004'})")
+    expect(q("#detail-panel-content")).to_contain_text("Map check")
+    for label in ("QCT", "DDA", "Increase in Basis", "Geographic designations"):
+        expect(q("#detail-panel-content")).not_to_contain_text(label)
+    page.evaluate("LihtcDetailPanel.hide()")
+    assert not any(part in url for url in requests for part in (
+        "/designations/", "/designations.js", "/area-map.js", "/data/hud-"))
     # Both coasts and the Keys should fit, with the lower 48 filling at
     # least 90% of one dimension on both desktop and phone.
     national_fit = """(padding = 0) => {

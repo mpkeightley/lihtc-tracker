@@ -1,6 +1,6 @@
 ![LIHTC Tracker — Low-Income Housing Tax Credit · United States](docs/assets/title.svg)
 
-Map housing financed by the Low-Income Housing Tax Credit and compare annual credit authority across states and territories.
+Map housing financed by the Low-Income Housing Tax Credit, compare annual credit authority across states and territories, and explore areas designated by HUD.
 
 The charts show regular annual credit authority under the federal formula. A state’s authority for one year does not measure the credits awarded to properties that entered service that year.
 
@@ -23,7 +23,7 @@ Start with [web/data/](web/data/) to use the published figures or [pipeline/](pi
 
 | Directory | Contents |
 | --- | --- |
-| [web/](web/) | Property map, State Credit Authority and Data Notes pages |
+| [web/](web/) | Property Map, State Credit Authority, QCT & DDA Explorer and Data Notes |
 | [web/data/](web/data/) | Property records, geographic boundaries, credit authority and summary figures |
 | [web/src/](web/src/) | JavaScript and CSS for interactive features, calculations and presentation |
 | [pipeline/](pipeline/) | Scripts that retrieve, clean, locate and validate HUD records |
@@ -38,9 +38,15 @@ Start with [web/data/](web/data/) to use the published figures or [pipeline/](pi
 
 ## How the tracker works
 
-The property map uses HUD records and Census boundaries. The authority charts use annual population figures, federal credit rates and National Pool records.
+**Property Map** uses HUD’s LIHTC property records and Census Bureau boundaries to locate projects and show property and unit counts by state, county and congressional district.
 
-![Property records are cleaned, mapped and checked. Annual credit authority is calculated and validated separately. Both workflows produce the datasets used by the tracker.](docs/assets/workflows.svg)
+**State Credit Authority** applies each year’s federal formula to population figures to calculate regular credit authority. It reports National Pool receipts separately.
+
+**QCT & DDA Explorer** displays [HUD’s 2027 boundaries](https://www.huduser.gov/portal/datasets/qct.html#year2027) for Qualified Census Tracts (QCTs) and Difficult Development Areas (DDAs). Search by ZIP code, outline a county or congressional district, or select a shaded area to see its HUD record.
+
+The Explorer does not map individual LIHTC properties or determine whether a project received an increase in eligible basis. An address search checks an estimated Census Bureau location against HUD’s boundaries. Near a boundary, check the matched address and compare the pin with [HUD’s interactive map](https://www.huduser.gov/portal/sadda/sadda_qct.html).
+
+![The Property Map locates HUD projects and checks totals. State Credit Authority calculates and checks annual figures. The QCT and DDA Explorer displays HUD boundaries separately from property records.](docs/assets/workflows.svg)
 
 ## Citation and use
 

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2027 QCT &amp; DDA Explorer · LIHTC Tracker</title>
+<link rel="stylesheet" href="vendor/leaflet-1.9.4/leaflet.css">
+<link rel="stylesheet" href="src/styles.css?v=425dd40">
+<link rel="stylesheet" href="src/areas-2027.css">
+<script defer src="vendor/leaflet-1.9.4/leaflet.js"></script>
+<script defer src="src/area-releases.js"></script>
+<script defer src="src/areas-2027.js"></script>
+</head>
+<body>
+<header id="app-header">
+  <div id="app-title">LIHTC Tracker</div>
+  <nav id="tracker-nav" data-page="areas" aria-label="Tracker pages"></nav>
+</header>
+<script src="src/navigation.js?v=areas-tabs"></script>
+<div class="intro">
+  <div class="intro-title">
+    <h1><span data-year>2027</span> QCT &amp; DDA Explorer</h1>
+    <a href="https://www.huduser.gov/portal/sadda/sadda_qct.html" target="_blank" rel="noopener">HUD map ↗</a>
+  </div>
+  <p>Explore HUD’s Qualified Census Tracts and Difficult Development Areas by county, congressional district or ZIP code.
+    <span>Select a shaded area to see its HUD record. The Explorer does not map individual LIHTC properties. <a href="data-notes.html#area-explorer">How the map works</a></span>
+  </p>
+</div>
+<main>
+<aside>
+  <div>
+    <div class="date">Effective January 1, <span data-year></span></div>
+    <select id="year" aria-label="Designation year" hidden></select>
+  </div>
+  <div class="finder">
+    <label for="search">Find an area</label>
+    <input id="search" type="search" autocomplete="off" placeholder="County, district, ZIP or tract ID" aria-controls="results" aria-describedby="area-help">
+    <p id="area-help">Try Fairfax County, VA-11 or a HUD area name.</p>
+    <div id="results" role="status" hidden></div>
+  </div>
+  <div class="layers">
+    <div class="heading">Map layers
+      <div class="help">
+        <button type="button" aria-label="About map layers and missing areas" aria-expanded="false" aria-controls="layer-info">i</button>
+        <div id="layer-info" class="tip" hidden>
+          <b>How to read the layers</b>
+          <p>DDA means Difficult Development Area. <span id="exclusion">HUD excludes QCTs from DDAs, even where the map layers overlap.</span></p>
+          <div id="gaps"></div>
+        </div>
+      </div>
+      <button id="all" type="button">Show all</button>
+    </div>
+    <label><input type="checkbox" id="qct" checked><i class="qct"></i>Qualified Census Tracts</label>
+    <label><input type="checkbox" id="sa" checked><i class="sa"></i>Metro DDAs</label>
+    <label><input type="checkbox" id="nm" checked><i class="nm"></i>Nonmetro DDAs</label>
+  </div>
+  <form id="address-form">
+    <div class="heading"><label for="address">Find an address</label>
+      <div class="help">
+        <button type="button" aria-label="Why address results can differ from HUD" aria-expanded="false" aria-controls="address-warning">i</button>
+        <div id="address-warning" class="tip" hidden>
+          <b>Why results can differ from HUD’s map</b>
+          <p>We use HUD’s boundaries, but Census and HUD may place the same address on opposite sides of a boundary. Check the matched street and pin.</p>
+        </div>
+      </div>
+    </div>
+    <div class="entry"><input id="address" name="address" autocomplete="on" required type="search" maxlength="200" placeholder="Street address and ZIP" aria-describedby="privacy address-warning"><button id="go" disabled>Search</button></div>
+    <p id="privacy">The U.S. Census Bureau receives your search and estimates the location.</p>
+    <div id="matches" role="status"></div>
+  </form>
+  <details>
+    <summary>Sources &amp; limitations</summary>
+    <p>County and congressional district outlines use simplified 2025 Census boundaries for reference. Districts reflect the 119th Congress, regardless of the HUD year. Shading shows the original HUD areas on both sides of the outline.</p>
+    <p>These are HUD’s original <span data-year></span> map files. The <a href="https://geocoding.geo.census.gov/geocoder/Geocoding_Services_API.html" target="_blank" rel="noopener">Census geocoder</a> estimates a point along a street. This can place it on the wrong side of a boundary. Check HUD’s map before relying on the result.</p>
+    <p>ZIP searches zoom to a <a href="https://www.census.gov/programs-surveys/geography/guidance/geo-areas/zctas.html">2020 Census ZIP area</a> or an approximate location. Place names and supplemental locations come from <a href="https://www.geonames.org/">GeoNames</a> (selected U.S. records, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). Some ZIPs have no mapped location. A ZIP alone cannot confirm a designation.</p>
+    <p>Download HUD’s original files in GeoJSON format.</p>
+    <a id="download-qct">QCT boundaries ↓</a> · <a id="download-dda">DDA boundaries ↓</a>
+    <p><a id="catalog" target="_blank" rel="noopener">HUD designations ↗</a> · <a id="notice" target="_blank" rel="noopener"><span data-year></span> notice ↗</a></p>
+    <p>The Explorer does not map individual LIHTC properties. <a href="data-notes.html#area-explorer">Read the data notes</a>.</p>
+    <p>LIHTC Tracker is an independent project. HUD does not endorse this site.</p>
+  </details>
+</aside>
+<div class="stage">
+  <div id="map" aria-label="Area designation map"></div>
+  <div id="outline" hidden>
+    <span id="outline-name" role="status"></span>
+    <button type="button" id="remove-outline" aria-label="Remove outline" title="Remove outline">×</button>
+  </div>
+  <button id="reset" type="button">↺ Reset map</button>
+  <div class="jump"><select id="place" aria-label="Jump to a region">
+    <option value="" disabled>Jump to…</option>
+    <option>United States</option><option>Alaska</option><option>Hawaii</option><option>Puerto Rico</option>
+    <option>Boston</option><option>Chicago</option><option>Los Angeles</option><option>Miami</option><option>New York</option><option>Seattle</option><option>Tucson</option>
+  </select></div>
+  <div role="status" id="status">Loading HUD’s boundaries…</div>
+  <div class="key"><span id="key-qct"><i class="qct"></i>QCT</span><span id="key-sa"><i class="sa"></i>Metro DDA</span><span id="key-nm"><i class="nm"></i>Nonmetro DDA</span></div>
+  <button id="toggle" aria-expanded="false">Layers &amp; search</button>
+</div>
+</main>
+</body></html>
