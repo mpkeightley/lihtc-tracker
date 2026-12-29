@@ -2,7 +2,7 @@
 
 Start with the [project overview](../README.md) or [reproduction instructions](REPRODUCTION.md).
 
-The 87 files below include source tables, calculation scripts, tests and website assets. Reviewed inputs document decisions or reference values. To update generated files, rerun the calculation or export that produced them.
+The files below include source tables, calculation scripts, tests and website assets. Reviewed inputs document decisions or reference values. To update generated files, rerun the calculation or export that produced them.
 
 ## Repository root
 
@@ -13,6 +13,9 @@ Project overview, citation, reuse notice and release information.
 | [`README.md`](../README.md) | Documentation | Introduces the tracker, links to the live site and explains how the data reach the map and charts. |
 | [`CITATION.cff`](../CITATION.cff) | Documentation | Supplies author and version information for citing the software. |
 | [`CHANGELOG.md`](../CHANGELOG.md) | Documentation | Summarizes changes in each public release, starting with v1.0.0. |
+| [`release.py`](../release.py) | Release tool | Prepares a proposal, checks the version and publishes an approved release. |
+| [`docs/RELEASES.md`](RELEASES.md) | Documentation | Explains how to prepare, review and verify a release. |
+| [`tests/test_release.py`](../tests/test_release.py) | Tests | Checks the release process without publishing anything. |
 | [`.gitignore`](../.gitignore) | Configuration | Lists local files that should stay outside version control. |
 | [`wrangler.toml`](../wrangler.toml) | Configuration | Tells Cloudflare which directory contains the website. |
 
@@ -161,7 +164,7 @@ Issue forms and automated project checks.
 | [`ISSUE_TEMPLATE/bug.yml`](../.github/ISSUE_TEMPLATE/bug.yml) | Configuration | Asks for steps to reproduce a technical problem. |
 | [`ISSUE_TEMPLATE/data.yml`](../.github/ISSUE_TEMPLATE/data.yml) | Configuration | Requests the record and evidence behind a data correction. |
 | [`ISSUE_TEMPLATE/methodology.yml`](../.github/ISSUE_TEMPLATE/methodology.yml) | Configuration | Collects questions about sources, definitions and calculations. |
-| [`workflows/checks.yml`](../.github/workflows/checks.yml) | Configuration | Runs data, browser and download tests when GitHub Actions is enabled. |
+| [`workflows/checks.yml`](../.github/workflows/checks.yml) | Configuration | Runs tests and publishes approved releases after the tests pass. |
 | [`ISSUE_TEMPLATE/config.yml`](../.github/ISSUE_TEMPLATE/config.yml) | Configuration | Directs reports to the three issue forms. |
 
 ## docs/assets/

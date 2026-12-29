@@ -32,9 +32,13 @@ Start with [web/data/](web/data/) to use the published figures or [pipeline/](pi
 | [tests/](tests/) | Website, formula and CSV download tests |
 | [docs/](docs/) | Methodology, reproduction instructions, file guide and credits |
 | [web/vendor/](web/vendor/) | Mapping and color libraries with their license notices |
-| [.github/](.github/) | Issue forms and automated checks |
+| [.github/](.github/) | Issue forms, automated checks and release publication |
 
 [**Browse the complete file guide →**](docs/FILE_GUIDE.md)
+
+## Releases
+
+See the [release history](CHANGELOG.md) for changes in each version. The [release instructions](docs/RELEASES.md) explain how one proposal updates Data Notes and the citation, and how the owner’s merge publishes the tested version on GitHub.
 
 ## How the tracker works
 
